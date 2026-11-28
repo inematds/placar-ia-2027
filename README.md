@@ -12,6 +12,8 @@ Você quer saber o que a IA vai mudar em 2027 sem cair no exagero nem no pânico
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/placar-ia-2027/guia/**
 
+🎬 Vídeo: https://www.youtube.com/watch?v=ruIUfQNdQeo
+
 ## Para começar: cole este pedido na sua IA
 
 Abra o Claude, o ChatGPT ou o Gemini (site ou aplicativo), numa conversa nova, e cole:

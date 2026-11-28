@@ -12,6 +12,8 @@ You want to know what AI will change in 2027 without falling for hype or panic. 
 
 Full guide (landing + step by step): **https://inematds.github.io/placar-ia-2027/guia/en/**
 
+🎬 Video: https://www.youtube.com/watch?v=ruIUfQNdQeo
+
 ## To start: paste this request into your AI
 
 Open Claude, ChatGPT or Gemini (website or app), in a new chat, and paste:
