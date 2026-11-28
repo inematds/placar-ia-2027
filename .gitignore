@@ -1,0 +1,5 @@
+meu-placar.json
+*.pyc
+__pycache__/
+capa/*.log
+guia/assets/*.log

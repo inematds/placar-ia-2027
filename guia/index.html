@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<!--
+  Guia (PT) do kit "Placar 2027". Versões: en/ e es/. Fatos: só os do placar.json (lido em 28/11/2026), com fonte e data.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placar 2027 — as 10 previsões de IA, o sinal que prova cada uma e o que você faz agora</title>
+<meta name="description" content="Kit grátis do INEMA. As 10 previsões de IA para 2027, cada uma com o sinal que prova se aconteceu, a data de conferir e o que você faz agora. Você marca o placar e a IA mostra as 3 que mais mexem com você.">
+<meta property="og:title" content="Placar 2027 — as 10 previsões de IA">
+<meta property="og:description" content="2027 tem dez previsões. Você não precisa temer. O placar diz o que fazer. Grátis no inema.club, direto na internet.">
+<meta property="og:image" content="https://inematds.github.io/placar-ia-2027/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/placar-ia-2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/placar-ia-2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/placar-ia-2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;
+    --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --nd:#1b1b24; --ndon:#2a2410; --bad:#F0918A;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --nd:#ffffff; --ndon:#FEF9C3; --bad:#A83426;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut);font-weight:600}
+  .menu a:hover{color:var(--txt)}
+  .direita{display:inline-flex;align-items:center;gap:8px}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+  .gh{color:var(--mut)!important;padding:.35em .45em}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:8px;min-height:34px;padding:.25em .6em;font:600 .8rem Sora,sans-serif;cursor:pointer}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .hero h1{letter-spacing:-.03em}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1rem,1.8vw,1.2rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:33em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .largo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.m{max-width:760px;margin-top:22px}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;grid-template-columns:1fr;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* animação do placar (topo das 10 previsões) */
+  .diag{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px;margin-top:28px;max-width:420px}
+  .diag svg{width:100%;height:auto;display:block}
+  .diag .ctl{display:flex;justify-content:space-between;align-items:center;padding:4px 8px 8px;font:600 .8rem Sora;color:var(--mut)}
+  .diag .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .8rem Sora;cursor:pointer}
+  .ln rect{fill:var(--nd);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
+  .ln.on rect{fill:var(--ndon);stroke:var(--amb)}
+  .ln text{font:700 15px Sora,sans-serif;fill:var(--mut);transition:fill .35s}
+  .ln.on text{fill:var(--txt)}
+  .ln .nn{font:800 15px Sora,sans-serif}
+  .ln circle{fill:var(--line);transition:fill .35s}
+  .ln.on circle{fill:var(--amb)}
+
+  /* contador fixo */
+  .contador{position:sticky;top:0;z-index:5;margin-top:26px;background:var(--bg);border:1px solid var(--fill);border-radius:12px;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .contador .pts{font:800 1.15rem Sora,sans-serif}
+  .contador .pts b{color:var(--amb-t);font-size:1.4rem}
+  .contador .conta{color:var(--mut);font-size:.9rem}
+
+  /* faixas das previsões */
+  .prevs{display:grid;gap:40px;margin-top:36px}
+  .prev{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .prev-lado{display:flex;flex-direction:column;gap:12px;position:sticky;top:76px}
+  .prev-num{font:800 3.4rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .prev-data{font:600 .85rem Sora,sans-serif;color:var(--mut)}
+  .prev-data b{color:var(--txt)}
+  .marcar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .marcar button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:600 .85rem/1.2 Sora,sans-serif;cursor:pointer;padding:.45em .5em;text-align:left}
+  .marcar button:hover{border-color:var(--mut)}
+  .marcar button[aria-pressed="true"]{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .marcar-rot{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  .prev-txt{display:flex;flex-direction:column;gap:12px}
+  .prev-txt h3{font-size:1.5rem;font-weight:800}
+  .prev-txt .bom{font-weight:600}
+  .campo{border-top:1px solid var(--line);padding-top:10px}
+  .campo span{display:block;font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--amb-t);margin-bottom:4px}
+  .campo.cuidado span{color:var(--mut)}
+  .campo.cuidado p{color:var(--mut);font-size:.95rem}
+  .origem{color:var(--mut);font-size:.9rem}
+
+  /* tabela */
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela td:first-child{font:800 1rem Sora,sans-serif;color:var(--amb-t)}
+  .tabela td:last-child{white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .questao .sub{margin-top:12px}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .travas{list-style:none;counter-reset:t;margin:24px 0 0;padding:0;display:grid;gap:10px;max-width:860px}
+  .travas li{counter-increment:t;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .travas li::before{content:counter(t);width:40px;height:40px;border-radius:10px;background:var(--fill);color:var(--tinta);font:800 1.1rem/40px Sora,sans-serif;text-align:center}
+  .travas b{font-family:Sora,sans-serif}
+  .travas i{font-style:normal;color:var(--mut)}
+
+  /* precisa / não promete */
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  .numero small{font-size:.82rem;color:var(--txt);opacity:.8}
+  #prova .sub{margin-top:20px;font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  /* fecho */
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:30px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr 1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    .prev{grid-template-columns:1fr;gap:18px}
+    .prev-lado{position:static}
+    .marcar{grid-template-columns:repeat(4,minmax(0,1fr))}
+    section{padding:52px 0}
+  }
+  @media (max-width:640px){
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .publicos{grid-template-columns:1fr}
+    .marcar{grid-template-columns:1fr 1fr}
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .prev-num{font-size:2.8rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções">
+    <a href="#jeitos">10 previsões</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a>
+  </nav>
+  <span class="direita">
+    <span class="lang" aria-label="Idioma">
+      <a class="on" href="./" aria-current="true">PT</a>
+      <a href="en/">EN</a>
+      <a href="es/">ES</a>
+    </span>
+    <a class="gh" href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">GitHub</a>
+    <button class="tema" id="tema" type="button" aria-label="Trocar o tema">☀️</button>
+  </span>
+</div></div>
+
+<!-- ========== TOPO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="forte">Placar 2027</span> <span class="esp">Previsões de IA</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">2027 tem dez previsões.</span> <span class="l">Você não precisa temer.</span> <span class="l"><em>O placar diz o que fazer.</em></span></span>
+    </h1>
+    <p class="lead">Todo dia sai uma previsão nova sobre IA, e fica difícil saber em qual acreditar. O Placar 2027 junta as dez maiores, cada uma com o sinal que prova se aconteceu, a data de conferir e o que você faz agora. Você conta o que faz e a IA mostra as três que mais mexem com você.</p>
+  </div>
+  <figure class="f2"><img src="assets/banner.jpg" alt="Placar 2027: as 10 previsões de IA e o sinal que prova cada uma" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copiar o pedido e começar
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Ver os vídeos</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e sem programar: você cola um pedido na IA que já usa.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Funciona offline: o placar desta página guarda as suas marcas no seu aparelho.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 previsões, cada uma com fonte pública e data (lido em 28/11/2026).</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="assets/hero.jpg" alt="Três chips de IA num pódio, como num placar de campeonato" width="1200" height="800"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== EM UMA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">Em uma frase</p>
+  <p class="frase"><strong>Você quer saber o que a IA vai mudar em 2027 sem cair no exagero nem no pânico.</strong> O Placar 2027 é um kit gratuito que troca cada previsão por três coisas que se conferem:</p>
+  <ul class="tres-j">
+    <li><b>o sinal</b>: o fato que prova que a previsão aconteceu;</li>
+    <li><b>a data</b>: até quando conferir (31/12/2027);</li>
+    <li><b>o que fazer agora</b>: uma ação para cada previsão, que vale mesmo se ela falhar.</li>
+  </ul>
+  <p class="mut">Você marca o placar e, no fim de 2027, sabe quantas acertaram.</p>
+</div></div></section>
+
+<!-- ========== PARA QUEM ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quem</p>
+  <h2>É para você se…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="assets/quem-estudante.jpg" alt="Estudante à noite com notebook e cadernos" loading="lazy" width="760" height="507">
+      <h3>Você está começando a carreira</h3>
+      <p>As vagas de entrada são as primeiras a encolher. Em 30 dias você monta um portfólio com 3 trabalhos inteiros feitos com IA.</p>
+      <p class="usa">Suas 3: <b>previsões 3, 4 e 1</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-escritorio.jpg" alt="Profissional de escritório conferindo uma planilha" loading="lazy" width="760" height="507">
+      <h3>Você trabalha em escritório</h3>
+      <p>Administrativo, financeiro, jurídico, marketing. Você passa 2 tarefas para um agente, confere, mede o tempo ganho e leva o número ao seu chefe.</p>
+      <p class="usa">Suas 3: <b>previsões 4, 3 e 9</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-empresa.jpg" alt="Dono de pequena empresa no balcão com um tablet" loading="lazy" width="760" height="507">
+      <h3>Você tem ou dirige uma empresa</h3>
+      <p>Você põe um agente num processo repetitivo, com as 5 travas, e decide pelo custo de cada tarefa concluída se amplia ou cancela.</p>
+      <p class="usa">Suas 3: <b>previsões 4, 8 e 2</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-dev.jpg" alt="Programador diante de dois monitores à noite" loading="lazy" width="760" height="507">
+      <h3>Você programa ou já usa agentes</h3>
+      <p>Você mede a maior tarefa que o agente termina sem você, põe bilhete e vigia nos trabalhos longos e deixa um plano B de modelo pronto.</p>
+      <p class="usa">Suas 3: <b>previsões 1, 4 e 8</b></p></article>
+    <article class="pub"><img class="quem-img" src="assets/quem-curioso.jpg" alt="Homem lendo no celular no sofá de casa, tranquilo" loading="lazy" width="760" height="507">
+      <h3>Você só quer entender, sem pânico</h3>
+      <p>Você lê o placar, segue a fonte de 3 previsões, marca o que mudou e conversa com a família sobre empregos.</p>
+      <p class="usa">Suas 3: <b>previsões 1, 3 e 7</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== COMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo"><img src="assets/banner-grade.jpg" alt="Placar 2027: a previsão, o sinal, a data, o que fazer, o seu perfil e o seu placar" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Como funciona</p>
+  <h2>Como funciona, em 3 passos</h2>
+  <p class="sub">Você fala de você. A IA faz a leitura. O placar guarda a conta.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Você conta o que faz</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Cola o pedido numa IA e responde: sua profissão, sua rotina e se já usa IA.</p></div>
+      <p class="porque"><span>Por quê</span>A mesma previsão pesa diferente para a estudante e para o dono da loja.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>A IA lê o placar e escolhe as suas 3</h3></header>
+      <div class="quem"><span class="tag ia">A IA</span><p>Lê as 10 previsões e diz quais 3 mais mexem com você, o sinal de cada uma, onde conferir e um plano de 30 dias, uma ação por semana.</p></div>
+      <p class="porque"><span>Por quê</span>O pedido proíbe tratar previsão como fato e inventar número: ela usa só o que está no placar, com a data.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Você marca o placar e confere nas datas</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Quando um sinal aparece, marca a previsão: aconteceu, parcial, ainda não ou não vai.</p></div>
+      <div class="quem"><span class="tag prog">O placar</span><p>Soma os pontos (aconteceu vale 1, parcial vale meio) e guarda as marcas no seu aparelho.</p></div>
+      <p class="porque"><span>Por quê</span>No fim de 2027 você sabe, com a sua conta, o que mudou de verdade.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== AS 10 PREVISÕES ========== -->
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">As 10 previsões</p>
+  <h2>Dez previsões. Um sinal para cada uma.</h2>
+  <p class="sub">Cada faixa tem a previsão, o fato que prova, onde estamos hoje e o que você faz agora. Marque o seu placar nos botões: a conta fica só neste aparelho.</p>
+
+  <div class="diag" data-placar-anim>
+    <div class="ctl"><span>O placar acende</span><button type="button" data-btn>Pausar</button></div>
+    <svg viewBox="0 0 360 452" role="img" aria-label="Animação: as dez linhas do placar acendem uma a uma">
+      <g class="ln" transform="translate(10,10)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">1</text><text x="44" y="24">IA constrói IA</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,54)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">2</text><text x="44" y="24">Robôs no turno</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,98)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">3</text><text x="44" y="24">Porta do emprego</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,142)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">4</text><text x="44" y="24">Agentes no trabalho</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,186)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">5</text><text x="44" y="24">Aparelho da OpenAI</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,230)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">6</text><text x="44" y="24">Óculos com IA</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,274)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">7</text><text x="44" y="24">Robotáxi no mundo</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,318)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">8</text><text x="44" y="24">Energia da IA</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,362)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">9</text><text x="44" y="24">IA faz ciência</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,406)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">10</text><text x="44" y="24">Mundos gerados</text><circle cx="318" cy="18" r="7"/></g>
+    </svg>
+  </div>
+
+  <div class="contador" aria-live="polite">
+    <p class="pts">Seu placar: <b id="pontos">0</b> de 10 pontos</p>
+    <p class="conta" id="conta">✅ 0 · 🟡 0 · ⏳ 10 · ❌ 0</p>
+  </div>
+
+  <div class="prevs">
+
+    <article class="prev" id="p1">
+      <div class="prev-lado">
+        <p class="prev-num">1</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 1" data-id="1">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>A IA começa a construir a próxima IA</h3>
+        <p class="bom">Sistemas de IA passam a fazer parte grande da pesquisa que cria os próximos modelos, e o ritmo de melhora acelera.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Uma empresa grande anuncia um "pesquisador de IA automatizado" (não só estagiário) ou mostra que a IA faz a maior parte da pesquisa de um modelo novo.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>A OpenAI diz que atingiu o "estagiário de pesquisa automatizado" (3,1 dias de agente por dia humano, em meados de agosto) e mira o pesquisador automatizado em março de 2028. Na Anthropic, mais de 80% do código mesclado em maio de 2026 foi escrito pelo Claude. Os autores do cenário AI 2027 agora veem um pesquisador de IA sobre-humano como provável em 2027.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Pare de medir a IA pelo modelo do mês: meça pelo tamanho da tarefa que ela termina sozinha no seu trabalho. Anote hoje a maior tarefa que ela fecha sem você e repita a medida a cada 3 meses.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Os números de aceleração vêm das próprias empresas e são preliminares.</p></div>
+        <p class="origem">Onde conferir: blogs oficiais da OpenAI e da Anthropic; AI Futures Project (cenário AI 2027); METR. Veja também o <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Relógio 2027</a>, o kit irmão que refaz as contas do cenário AI 2027.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p2">
+      <div class="prev-lado">
+        <p class="prev-num">2</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 2" data-id="2">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Robôs humanoides saem da demonstração e vão trabalhar</h3>
+        <p class="bom">Os humanoides passam de algumas centenas em teste para milhares trabalhando em fábricas e depósitos; a casa vem depois.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Uma empresa confirma entregas pagas a clientes de fora em escala de milhares, com robô trabalhando no turno.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>A 1X abriu em abril de 2026 uma fábrica para 10 mil robôs no primeiro ano e mira mais de 100 mil por ano até o fim de 2027 (o NEO custa US$ 20 mil ou US$ 499 por mês). A Tesla fala em entregar o Optimus a empresas de fora por volta do fim de 2027. No teste da Anthropic com robô simulado (RoboDojo), o Claude Fable 5.2 fez 64,9% contra 27,6% do modelo de 10 semanas antes.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Se você trabalha com operação, depósito ou manutenção: aprenda a supervisionar e corrigir máquinas, não só a operar. Quem sabe ensinar e conferir o robô fica no turno.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Meta de fábrica não é entrega; o RoboDojo é teste interno em simulação.</p></div>
+        <p class="origem">Onde conferir: comunicados da 1X, Tesla, Figure, Boston Dynamics/Hyundai, Agility e Unitree; relatórios trimestrais.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p3">
+      <div class="prev-lado">
+        <p class="prev-num">3</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 3" data-id="3">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>A porta de entrada do emprego fica menor</h3>
+        <p class="bom">O efeito da IA no emprego aparece nos dados, primeiro como menos vagas para quem está começando, e sobe aos poucos para cargos acima.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Pesquisas com dados de folha de pagamento mostram a queda de contratação de jovens nas profissões expostas crescendo e chegando a faixas de idade maiores.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>Jovens de 22 a 25 anos nas profissões mais expostas têm emprego cerca de 19% abaixo do esperado, por menos contratação (Stanford, agosto de 2026). Na Anthropic, júniores caíram de 27% para 9% das contratações técnicas. A IA foi citada em 121.401 cortes nos EUA de janeiro a outubro de 2026. Ainda não há prova de desemprego em massa.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Não dispute com a IA a tarefa de júnior: mostre que você entrega o trabalho inteiro usando IA, com prova (um portfólio de 3 entregas reais feitas com agente, e o antes e depois).</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>O efeito medido é contratação menor, não demissão em massa.</p></div>
+        <p class="origem">Onde conferir: Stanford Digital Economy Lab ("Canaries in the Coal Mine"); relatórios de demissões da Challenger, Gray &amp; Christmas; dados de emprego do seu país.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p4">
+      <div class="prev-lado">
+        <p class="prev-num">4</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 4" data-id="4">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Agentes passam a fazer o trabalho inteiro</h3>
+        <p class="bom">Depois de fazer tarefas e projetos, os agentes (IAs que agem sozinhas no computador) recebem objetivos e cuidam de funções inteiras por dias, como um colega de equipe.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Empresas comuns (não só as de IA) põem agentes com conta própria (e-mail, agenda, pastas) para cuidar de uma função contínua, com resultado medido.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>Os três grandes já vendem agentes que seguem trabalhando depois que você fecha o computador. A Gartner prevê que mais de 40% dos projetos de IA agêntica (projetos com agentes) serão cancelados até o fim de 2027, por custo, valor incerto ou controle de risco fraco.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Antes de pôr mais agentes, ponha as <a href="#travas">5 travas</a>: custo por tarefa concluída, bilhete de estado, vigia, prova de que fez e plano para quando falha. É o que separa o projeto que fica dos 40% cancelados.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>A Gartner fala em cancelamento de projetos, não em fracasso da tecnologia.</p></div>
+        <p class="origem">Onde conferir: lançamentos de agentes da OpenAI, Google e Anthropic; pesquisas da Gartner sobre IA agêntica.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p5">
+      <div class="prev-lado">
+        <p class="prev-num">5</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 5" data-id="5">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>O primeiro aparelho da OpenAI</h3>
+        <p class="bom">A OpenAI lança seu primeiro aparelho físico, feito com o time de Jony Ive (o designer do iPhone), sem querer substituir o celular.</p>
+        <div class="campo"><span>O sinal que prova</span><p>O aparelho está à venda e chega às casas.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>Em declaração num tribunal, a OpenAI disse que o aparelho não chega aos clientes antes do fim de fevereiro de 2027 e não vai se chamar "io". Formato e preço ainda são boato.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Nada a comprar ainda. Treine o hábito que esses aparelhos pedem: pedir à IA falando, em frases completas, com o objetivo e o prazo.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Formato e preço não foram confirmados pela OpenAI.</p></div>
+        <p class="origem">Onde conferir: anúncios oficiais da OpenAI; imprensa de tecnologia.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p6">
+      <div class="prev-lado">
+        <p class="prev-num">6</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 6" data-id="6">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>A guerra dos óculos com IA</h3>
+        <p class="bom">Meta, Google, Samsung e Apple disputam óculos com IA que vê o que você vê e ouve o que você ouve; o chat deixa de ser o único jeito de usar IA.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Três ou mais marcas grandes vendendo óculos com IA no varejo, e a Apple apresentando os dela.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>Samsung e Google abriram em 12/11/2026 a pré-venda de óculos com Gemini a partir de US$ 395, sem tela. A Meta já vende óculos com IA.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Pense no seu trabalho que acontece longe da mesa (visita, obra, balcão, sala de aula): é ali que a IA de óculos entra primeiro. Liste 3 momentos em que você queria uma ajuda sem tirar o celular do bolso.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Óculos com IA podem continuar nicho; as vendas cresceram, mas o ritmo caiu em 2026.</p></div>
+        <p class="origem">Onde conferir: lojas e anúncios da Meta, Google/Samsung e Apple.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p7">
+      <div class="prev-lado">
+        <p class="prev-num">7</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 7" data-id="7">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Táxi sem motorista em cidades do mundo todo</h3>
+        <p class="bom">O robotáxi deixa de ser novidade de poucas cidades americanas e passa a operar em grandes cidades de vários países.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Viagens comerciais sem motorista abertas ao público fora dos EUA e da China (Tóquio, Londres ou Europa).</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>A Waymo faz mais de meio milhão de viagens por semana (setembro de 2026) e anunciou Tóquio para 2027.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Se você vive de transporte ou entrega, acompanhe quando o robotáxi chegar a uma cidade do seu país: é o sinal para planejar a próxima fonte de renda com 2 a 3 anos de folga.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Cada país tem sua lei; chegar a Tóquio não quer dizer chegar ao Brasil.</p></div>
+        <p class="origem">Onde conferir: blog da Waymo; anúncios da Tesla, Zoox, Baidu Apollo Go e Pony.ai.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p8">
+      <div class="prev-lado">
+        <p class="prev-num">8</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 8" data-id="8">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>A explosão da computação vira questão de energia</h3>
+        <p class="bom">As empresas de IA gastam como nunca em centros de dados, e o gargalo deixa de ser dinheiro ou chip e passa a ser energia elétrica.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Centros de dados de 1 gigawatt ou mais funcionando (1 GW é perto de um reator nuclear grande) e notícias de projeto atrasado por falta de energia.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>Microsoft, Google, Amazon e Meta somam cerca de US$ 725 bilhões de investimento previsto para 2026. O Stargate de Abilene (Texas) vai até 1,2 GW; o Hyperion da Meta mira 5 GW por volta de 2032.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Conte com IA mais barata por tarefa, mas com fila e limite nos horários de pico. Tenha sempre um plano B de modelo (outro serviço ou um modelo no seu computador) para o trabalho que não pode parar.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Capacidade planejada não é capacidade ligada; alguns projetos se sobrepõem.</p></div>
+        <p class="origem">Onde conferir: resultados trimestrais de Microsoft, Google, Amazon e Meta; anúncios do Stargate (OpenAI) e da Meta.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p9">
+      <div class="prev-lado">
+        <p class="prev-num">9</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 9" data-id="9">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>A IA começa a fazer ciência de verdade</h3>
+        <p class="bom">A IA passa de ajudante a autora de descobertas em matemática, remédios e materiais; o gargalo vira a gente conseguir conferir tudo.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Um remédio cujo alvo e molécula vieram de IA passa na fase 3 (o último teste em pessoas antes da aprovação), ou um resultado científico grande feito por IA é aceito pela comunidade.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>O rentosertib (para fibrose pulmonar), da Insilico, está em fase 3 desde setembro de 2026; a empresa diz que alvo e molécula vieram de IA generativa. A OpenAI for Science mira chegar em 2030 com a ciência de 2050.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>No seu trabalho, a vantagem vai para quem confere bem: crie o hábito de pedir à IA a fonte e o teste de cada resposta, e de checar um item por amostra.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>A fase 3 pode falhar; vários resultados de IA em matemática ainda são discutidos.</p></div>
+        <p class="origem">Onde conferir: revistas Nature e Science; comunicados da Insilico, Isomorphic Labs, OpenAI for Science e Google DeepMind.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p10">
+      <div class="prev-lado">
+        <p class="prev-num">10</p>
+        <p class="prev-data">Conferir até <b>31/12/2027</b></p>
+        <p class="marcar-rot">Seu placar</p>
+        <div class="marcar" role="group" aria-label="Seu placar para a previsão 10" data-id="10">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Aconteceu</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Parcial</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Ainda não</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Não vai</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Mundos inteiros gerados por IA</h3>
+        <p class="bom">A IA gera mundos interativos em tempo real, com som e personagens; o uso maior pode ser treinar robôs e agentes, não só jogos.</p>
+        <div class="campo"><span>O sinal que prova</span><p>Pessoas passando horas num mundo gerado por IA (um jogo popular) ou robôs treinados nesses mundos funcionando no mundo real.</p></div>
+        <div class="campo"><span>Onde estamos (28/11/2026)</span><p>O Google DeepMind anunciou o Genie 4 em 27/10/2026: mundo interativo em tempo real, com áudio, ainda em prévia de pesquisa.</p></div>
+        <div class="campo"><span>O que fazer agora</span><p>Se você ensina, treina ou vende: imagine sua aula, seu treinamento ou seu produto como um lugar onde a pessoa entra e pratica. Anote uma ideia; quando a ferramenta abrir, você já sabe o que testar.</p></div>
+        <div class="campo cuidado"><span>Cuidado</span><p>Hoje os mundos ficam coerentes só por alguns minutos.</p></div>
+        <p class="origem">Onde conferir: Google DeepMind (Genie), Runway, World Labs.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>Nº</th><th>Previsão</th><th>O sinal que prova</th><th>Conferir até</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>A IA constrói a próxima IA</td><td>"Pesquisador de IA automatizado" anunciado</td><td>31/12/2027</td></tr>
+      <tr><td>2</td><td>Humanoides vão trabalhar</td><td>Milhares entregues a clientes, no turno</td><td>31/12/2027</td></tr>
+      <tr><td>3</td><td>Porta de entrada menor</td><td>Queda de contratação chega a idades maiores</td><td>31/12/2027</td></tr>
+      <tr><td>4</td><td>Agentes fazem o trabalho inteiro</td><td>Empresa comum dá conta própria a um agente</td><td>31/12/2027</td></tr>
+      <tr><td>5</td><td>Aparelho da OpenAI</td><td>À venda e chegando às casas</td><td>31/12/2027</td></tr>
+      <tr><td>6</td><td>Óculos com IA</td><td>3 marcas no varejo e a Apple apresenta os dela</td><td>31/12/2027</td></tr>
+      <tr><td>7</td><td>Robotáxi no mundo</td><td>Viagens abertas fora dos EUA e da China</td><td>31/12/2027</td></tr>
+      <tr><td>8</td><td>Energia vira o gargalo</td><td>Centro de dados de 1 GW ligado; projeto atrasado por energia</td><td>31/12/2027</td></tr>
+      <tr><td>9</td><td>IA faz ciência</td><td>Remédio vindo de IA passa na fase 3</td><td>31/12/2027</td></tr>
+      <tr><td>10</td><td>Mundos gerados por IA</td><td>Jogo popular ou robô treinado nesses mundos</td><td>31/12/2027</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== QUESTÕES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Questões importantes</p>
+  <h2>Três perguntas que todo mundo faz</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>E se nada disso acontecer?</h3>
+  <p class="sub">Então o placar mostra, e isso também é resposta. Previsão não é fato: é o que empresas e pesquisadores dizem que esperam.</p>
+  <figure class="largo m"><img src="assets/q-medir.jpg" alt="Pessoa na arquibancada olhando um placar com linhas acesas e apagadas" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco"><h3>O placar mede, não torce</h3><p>Cada previsão tem um sinal claro e uma data. Se o sinal não aparecer até 31/12/2027, você marca "não vai" e pronto. Ninguém ganha nada se você acreditar.</p></div>
+    <div class="bloco"><h3>A ação vale mesmo assim</h3><p>Medir o que a IA faz sozinha, conferir as respostas, ter um plano B: cada "o que fazer agora" ajuda mesmo que a previsão falhe.</p></div>
+  </div>
+  <p class="analogia"><b>Como no dia a dia:</b> a previsão do tempo diz 80% de chuva. Você leva o guarda-chuva e, à noite, olha se choveu. Não precisa acreditar nem temer: só conferir.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>A IA vai tirar meu emprego em 2027?</h3>
+  <p class="sub">O que os dados mostram hoje é uma porta de entrada menor, não desemprego em massa.</p>
+  <figure class="largo m"><img src="assets/q-emprego.jpg" alt="Jovem com mochila diante da porta quase fechada de um prédio de escritórios" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco"><h3>O que já se mede</h3>
+      <p class="medido">Jovens de 22 a 25 anos nas profissões mais expostas: emprego cerca de 19% abaixo do esperado (Stanford, agosto de 2026).</p>
+      <p class="medido">Na Anthropic, júniores caíram de 27% para 9% das contratações técnicas.</p>
+      <p class="medido">A IA foi citada em 121.401 cortes nos EUA de janeiro a outubro de 2026.</p></div>
+    <div class="bloco"><h3>O que isso quer dizer</h3><p>A queda é de contratação, não de demissão: quem já está dentro sente menos, quem chega encontra menos vagas. Ainda não há prova de desemprego em massa.</p><p>O que ajuda: mostrar que você entrega o trabalho inteiro usando IA, com 3 entregas reais e o antes e depois.</p></div>
+  </div>
+  <p class="analogia"><b>Como no dia a dia:</b> tiraram o primeiro degrau da escada. Quem já subiu continua; quem chega precisa de um banquinho para alcançar o segundo. O portfólio é esse banquinho.</p>
+  </div>
+
+  <div class="questao" id="travas">
+  <h3 class="q-tit"><span>3</span>Vou usar agentes: por onde começo sem virar os 40% cancelados?</h3>
+  <p class="sub">A Gartner prevê que mais de 40% dos projetos de IA agêntica serão cancelados até o fim de 2027 (Gartner, junho de 2025). O projeto que fica não é o que tem mais agentes: é o que põe estas 5 travas antes de crescer.</p>
+  <figure class="largo m"><img src="assets/q-travas.jpg" alt="Mesa com recibo, caderno de manutenção, alarme de cozinha, bilhete e calculadora" loading="lazy" width="1200" height="800"></figure>
+  <ol class="travas">
+    <li><p><b>Custo por tarefa concluída.</b> Quanto custa cada tarefa terminada e aceita, somando as tentativas que falharam e o seu tempo conferindo. <i>Como o restaurante que mede o custo de cada prato, não o gás do dia.</i></p></li>
+    <li><p><b>Bilhete de estado.</b> O agente deixa por escrito o que fez, o que falta e o que não pode mudar, para outro continuar sem refazer. <i>Como a passagem de plantão do hospital.</i></p></li>
+    <li><p><b>Vigia.</b> Um programa simples confere se o trabalho andou e avisa quando parou ou terminou. <i>Como o alarme do forno.</i></p></li>
+    <li><p><b>Prova de que fez.</b> "Pronto" só vale com prova: o teste que passou, o arquivo que existe, o número conferido. <i>Como o recibo, não a promessa de pagamento.</i></p></li>
+    <li><p><b>Plano para quando falha.</b> Cada falha vira uma linha: o que quebrou e a menor correção. Em umas 10 linhas o padrão aparece. <i>Como o caderno de manutenção do carro.</i></p></li>
+  </ol>
+  </div>
+</div></section>
+
+<!-- ========== ANTES DE INSTALAR ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de instalar</p>
+  <h2>O que você precisa ter, e o que o placar não promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Você precisa de</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Para marcar o placar: só esta página.</strong><span>Nada a instalar. Depois de aberta, funciona sem internet, e as marcas ficam no seu aparelho.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Para as suas 3 previsões: uma IA que abra links.</strong><span>Claude, ChatGPT ou Gemini, a que você já usa. O pedido manda ela ler o placar na internet; se a sua não abrir links, baixe o ZIP e anexe na conversa.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>O placar não promete</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Acertar o futuro.</strong><span>São previsões de terceiros, não fatos.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Dizer se o seu emprego está seguro.</strong><span>Mostra sinais e ações, não destino.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Se atualizar sozinho.</strong><span>Os números foram lidos em 28/11/2026; depois disso, confira nas fontes de cada previsão.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== NA PRÁTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">Na prática</p>
+  <h2>Para começar, cole este pedido na sua IA</h2>
+  <ol class="tres">
+    <li><p>Abra a IA que você já usa (Claude, ChatGPT ou Gemini), no site ou no aplicativo, numa conversa nova.</p></li>
+    <li><p>Cole o pedido. Ela lê o placar e pergunta o que você faz.</p></li>
+    <li><p>Responda e receba as suas 3 previsões, o sinal de cada uma e um plano de 30 dias. Depois marque o placar <a href="#jeitos">nesta página</a>.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>O texto é para a IA. Você só precisa copiar.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+    </div>
+<pre id="pedidoTxt">Leia o Placar 2027: https://github.com/inematds/placar-ia-2027 (arquivos placar.json e PREPARE-SE.md).
+São 10 previsões de IA para 2027, cada uma com o sinal que prova, a data de conferir e o que fazer agora.
+
+1. Antes de qualquer coisa, me pergunte o que eu faço (profissão, rotina, se uso IA hoje).
+2. Diga, em linguagem simples, quais 3 previsões mais mexem comigo e por quê.
+3. Para cada uma, o sinal que eu devo acompanhar e onde conferir.
+4. Monte um plano de 30 dias, uma ação por semana, que caiba na minha rotina.
+5. Se eu uso ou vou usar agentes, diga quais das 5 travas do PREPARE-SE.md me faltam.
+Não trate previsão como fato e não invente número: use só os que estão no placar, com a data.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">O placar desta página já funciona no seu navegador: leia as 10 faixas e marque os botões. Não precisa de conta nem de IA para isso.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com o placar, o texto das 5 travas e um programa pequeno. <a href="https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip">Baixe o ZIP do kit</a> ou veja o <a href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">repositório</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Como usar o placar no terminal, os testes e as fontes de cada previsão estão no <a href="https://github.com/inematds/placar-ia-2027#instalação-técnica" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VÍDEOS ========== -->
+<section id="video" hidden><div class="wrap">
+  <p class="kicker">Vídeos</p>
+  <h2>Entenda em poucos minutos</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+</div></section>
+
+<!-- ========== MEDIDO ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>Os números que já existem, com fonte e data</h2>
+  <div class="numeros">
+    <div class="numero"><b>19%</b><span>abaixo do esperado: o emprego de jovens de 22 a 25 anos nas profissões mais expostas à IA.</span><small>Stanford, agosto de 2026</small></div>
+    <div class="numero"><b>27% → 9%</b><span>foi a queda da fatia de júniores nas contratações técnicas da Anthropic.</span><small>Anthropic, lido em 28/11/2026</small></div>
+    <div class="numero"><b>40%</b><span>ou mais dos projetos de IA agêntica serão cancelados até o fim de 2027. É uma previsão, não uma medida.</span><small>Gartner, junho de 2025</small></div>
+    <div class="numero"><b>64,9% × 27,6%</b><span>no teste com robô simulado: o Claude Fable 5.2 contra o modelo de 10 semanas antes.</span><small>Anthropic, teste interno em simulação</small></div>
+    <div class="numero"><b>500 mil</b><span>viagens por semana sem motorista, ou mais.</span><small>Waymo, setembro de 2026</small></div>
+    <div class="numero"><b>US$ 725 bi</b><span>de investimento previsto para 2026 por Microsoft, Google, Amazon e Meta, somados.</span><small>Previsões das empresas, lido em 28/11/2026</small></div>
+  </div>
+  <p class="sub">Cada número vem do placar, com a fonte pública e a data em que foi lido. Nenhum foi medido pelo INEMA: o kit junta, data e aponta onde conferir.</p>
+</div></section>
+
+<!-- ========== PERGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Perguntas</p>
+  <h2>Perguntas antes de começar</h2>
+  <div class="faq">
+    <details><summary>Preciso programar?</summary><p>Não. Para marcar, use os botões desta página. Para as suas 3 previsões, cole o pedido na IA que você já usa.</p></details>
+    <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto. O pedido usa a IA que você já tem, no plano que você já usa.</p></details>
+    <details><summary>Onde ficam as minhas marcas?</summary><p>Só no seu navegador, neste aparelho. Nada é enviado. Se você limpar os dados do navegador ou trocar de aparelho, o placar volta a zero.</p></details>
+    <details><summary>De onde vêm as previsões?</summary><p>Do que empresas, pesquisadores e o cenário AI 2027 dizem esperar para 2027. Cada faixa diz onde conferir, e cada número tem a fonte e a data.</p></details>
+    <details><summary>Quando o placar é atualizado?</summary><p>À mão, com a data de leitura. Esta versão foi lida em 28/11/2026. No fim de 2027 o resultado é marcado e publicado.</p></details>
+    <details><summary>Qual a diferença para o Relógio 2027?</summary><p>O <a href="https://inematds.github.io/relogio-2027/guia/" target="_blank" rel="noopener">Relógio 2027</a> refaz as contas do cenário AI 2027. O Placar acompanha 10 previsões e diz o que fazer com cada uma.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== FECHO ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>Qual das 10 previsões você acha que acontece primeiro?</h2>
+  <p>Marque o seu palpite no placar e veja outros kits grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Placar 2027 · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <span>Previsão não é fato. Lido em 28/11/2026.</span>
+</div></footer>
+
+<script>
+(function(){
+  /* textos que mudam por idioma */
+  var T={tema:'Trocar o tema', copiado:'Copiado', avisoCopia:'Pedido copiado.', selecione:'Selecione o texto e copie', pausar:'Pausar', repetir:'Repetir', dec:','};
+  window.PLACAR_T=T;
+
+  /* tema */
+  var KT='placar-ia-2027-tema', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? '🌙' : '☀️'; }
+  try{ if(localStorage.getItem(KT)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(KT, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopia; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+
+  /* o placar: 4 estados por previsão, gravados neste aparelho (aconteceu = 1, parcial = 0,5) */
+  var KP='placar-ia-2027-marcas', marcas={};
+  try{ var bruto=localStorage.getItem(KP); if(bruto){ var lido=JSON.parse(bruto); if(lido && typeof lido==='object') marcas=lido; } }catch(e){ marcas={}; }
+  var grupos=[].slice.call(document.querySelectorAll('.marcar[data-id]'));
+  var pts=document.getElementById('pontos'), conta=document.getElementById('conta');
+  function estado(id){ var s=marcas[id]; return (s==='aconteceu'||s==='parcial'||s==='nao-vai')?s:'ainda-nao'; }
+  function grava(){ try{ localStorage.setItem(KP, JSON.stringify(marcas)); }catch(e){} }
+  function pinta(){
+    var c={'aconteceu':0,'parcial':0,'ainda-nao':0,'nao-vai':0};
+    grupos.forEach(function(g){
+      var id=g.getAttribute('data-id'), s=estado(id); c[s]++;
+      [].forEach.call(g.querySelectorAll('button'),function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-s')===s ? 'true':'false'); });
+    });
+    var p=c['aconteceu']+c['parcial']*0.5;
+    pts.textContent=String(p).replace('.',T.dec);
+    conta.textContent='✅ '+c['aconteceu']+' · 🟡 '+c['parcial']+' · ⏳ '+c['ainda-nao']+' · ❌ '+c['nao-vai'];
+  }
+  grupos.forEach(function(g){
+    g.addEventListener('click',function(ev){
+      var x=ev.target.closest('button'); if(!x) return;
+      var id=g.getAttribute('data-id'), s=x.getAttribute('data-s');
+      if(marcas[id]===s){ delete marcas[id]; } else if(s==='ainda-nao'){ delete marcas[id]; } else { marcas[id]=s; }
+      grava(); pinta();
+    });
+  });
+  pinta();
+})();
+</script>
+<script>
+/* Animação do placar: as 10 linhas acendem uma a uma. Um loop rAF, pausado fora da tela; movimento reduzido = tudo aceso, parado. */
+(function(){
+  var el=document.querySelector('[data-placar-anim]'); if(!el) return;
+  var T=window.PLACAR_T||{pausar:'Pausar',repetir:'Repetir'};
+  var lns=[].slice.call(el.querySelectorAll('.ln')), btn=el.querySelector('[data-btn]');
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var PASSO=380, SEGURA=2600, APAGA=700, TOTAL=lns.length*PASSO+SEGURA+APAGA;
+  var t=0, vis=false, play=!reduz, rodando=false, ult=0, umaVez=false;
+  function desenha(tt){
+    var acesas = tt < lns.length*PASSO+SEGURA ? Math.min(lns.length, Math.floor(tt/PASSO)+1) : 0;
+    lns.forEach(function(l,i){ l.classList.toggle('on', i<acesas); });
+  }
+  function tudo(){ lns.forEach(function(l){ l.classList.add('on'); }); }
+  if(reduz){ tudo(); btn.textContent=T.repetir; } else { desenha(0); }
+  btn.addEventListener('click',function(){
+    if(reduz||!play){ if(reduz) umaVez=true; t=0; play=true; btn.textContent=T.pausar; }
+    else { play=false; btn.textContent=T.repetir; }
+    kick();
+  });
+  function kick(){ if(!rodando&&vis&&play){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){
+    if(!vis||!play){ rodando=false; return; }
+    t+=Math.min(64,now-ult); ult=now;
+    if(umaVez && t>=lns.length*PASSO){ tudo(); play=false; umaVez=false; btn.textContent=T.repetir; rodando=false; return; }
+    if(t>=TOTAL) t=0;
+    desenha(t); requestAnimationFrame(loop);
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ vis=e.isIntersecting; }); kick(); },{threshold:.15}).observe(el);
+  } else { vis=true; kick(); }
+})();
+</script>
+</body>
+</html>

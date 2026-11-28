@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<!--
+  Guide (EN) for the "Placar 2027" kit. Source: ../index.html (PT). Facts: only those in placar.json (read on Nov 28, 2026), with source and date.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placar 2027 — the 10 AI predictions, the signal that proves each one and what you do now</title>
+<meta name="description" content="A free INEMA kit. The 10 AI predictions for 2027, each with the signal that proves it happened, the date to check and what you do now. You mark the scoreboard and an AI shows the 3 that matter most to you.">
+<meta property="og:title" content="Placar 2027 — the 10 AI predictions">
+<meta property="og:description" content="2027 has ten predictions. You don't need to fear them. The scoreboard says what to do. Free at inema.club, right on the internet.">
+<meta property="og:image" content="https://inematds.github.io/placar-ia-2027/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/placar-ia-2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/placar-ia-2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/placar-ia-2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;
+    --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --nd:#1b1b24; --ndon:#2a2410; --bad:#F0918A;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --nd:#ffffff; --ndon:#FEF9C3; --bad:#A83426;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut);font-weight:600}
+  .menu a:hover{color:var(--txt)}
+  .direita{display:inline-flex;align-items:center;gap:8px}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+  .gh{color:var(--mut)!important;padding:.35em .45em}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:8px;min-height:34px;padding:.25em .6em;font:600 .8rem Sora,sans-serif;cursor:pointer}
+
+  
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .hero h1{letter-spacing:-.03em}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1rem,1.8vw,1.2rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:33em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .largo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.m{max-width:760px;margin-top:22px}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  
+  .passos{margin-top:34px;display:grid;gap:16px;grid-template-columns:1fr;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+
+  
+  .diag{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:14px 10px 6px;margin-top:28px;max-width:420px}
+  .diag svg{width:100%;height:auto;display:block}
+  .diag .ctl{display:flex;justify-content:space-between;align-items:center;padding:4px 8px 8px;font:600 .8rem Sora;color:var(--mut)}
+  .diag .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .8rem Sora;cursor:pointer}
+  .ln rect{fill:var(--nd);stroke:var(--line);stroke-width:1.5;transition:fill .35s,stroke .35s}
+  .ln.on rect{fill:var(--ndon);stroke:var(--amb)}
+  .ln text{font:700 15px Sora,sans-serif;fill:var(--mut);transition:fill .35s}
+  .ln.on text{fill:var(--txt)}
+  .ln .nn{font:800 15px Sora,sans-serif}
+  .ln circle{fill:var(--line);transition:fill .35s}
+  .ln.on circle{fill:var(--amb)}
+
+  
+  .contador{position:sticky;top:0;z-index:5;margin-top:26px;background:var(--bg);border:1px solid var(--fill);border-radius:12px;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .contador .pts{font:800 1.15rem Sora,sans-serif}
+  .contador .pts b{color:var(--amb-t);font-size:1.4rem}
+  .contador .conta{color:var(--mut);font-size:.9rem}
+
+  
+  .prevs{display:grid;gap:40px;margin-top:36px}
+  .prev{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .prev-lado{display:flex;flex-direction:column;gap:12px;position:sticky;top:76px}
+  .prev-num{font:800 3.4rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .prev-data{font:600 .85rem Sora,sans-serif;color:var(--mut)}
+  .prev-data b{color:var(--txt)}
+  .marcar{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .marcar button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:600 .85rem/1.2 Sora,sans-serif;cursor:pointer;padding:.45em .5em;text-align:left}
+  .marcar button:hover{border-color:var(--mut)}
+  .marcar button[aria-pressed="true"]{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .marcar-rot{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  .prev-txt{display:flex;flex-direction:column;gap:12px}
+  .prev-txt h3{font-size:1.5rem;font-weight:800}
+  .prev-txt .bom{font-weight:600}
+  .campo{border-top:1px solid var(--line);padding-top:10px}
+  .campo span{display:block;font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--amb-t);margin-bottom:4px}
+  .campo.cuidado span{color:var(--mut)}
+  .campo.cuidado p{color:var(--mut);font-size:.95rem}
+  .origem{color:var(--mut);font-size:.9rem}
+
+  
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela td:first-child{font:800 1rem Sora,sans-serif;color:var(--amb-t)}
+  .tabela td:last-child{white-space:nowrap}
+
+  
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .questao .sub{margin-top:12px}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .travas{list-style:none;counter-reset:t;margin:24px 0 0;padding:0;display:grid;gap:10px;max-width:860px}
+  .travas li{counter-increment:t;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .travas li::before{content:counter(t);width:40px;height:40px;border-radius:10px;background:var(--fill);color:var(--tinta);font:800 1.1rem/40px Sora,sans-serif;text-align:center}
+  .travas b{font-family:Sora,sans-serif}
+  .travas i{font-style:normal;color:var(--mut)}
+
+  
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  
+  .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  .numero small{font-size:.82rem;color:var(--txt);opacity:.8}
+  #prova .sub{margin-top:20px;font-size:.93rem}
+
+  
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:30px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr 1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    .prev{grid-template-columns:1fr;gap:18px}
+    .prev-lado{position:static}
+    .marcar{grid-template-columns:repeat(4,minmax(0,1fr))}
+    section{padding:52px 0}
+  }
+  @media (max-width:640px){
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .publicos{grid-template-columns:1fr}
+    .marcar{grid-template-columns:1fr 1fr}
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .prev-num{font-size:2.8rem}
+  }
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Sections">
+    <a href="#jeitos">10 predictions</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a>
+  </nav>
+  <span class="direita">
+    <span class="lang" aria-label="Language">
+      <a href="../">PT</a>
+      <a class="on" href="./" aria-current="true">EN</a>
+      <a href="../es/">ES</a>
+    </span>
+    <a class="gh" href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">GitHub</a>
+    <button class="tema" id="tema" type="button" aria-label="Switch theme">☀️</button>
+  </span>
+</div></div>
+
+<!-- ========== TOP ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="forte">Placar 2027</span> <span class="esp">AI predictions</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">2027 has ten predictions.</span> <span class="l">You need not fear them.</span> <span class="l"><em>The board says what to do.</em></span></span>
+    </h1>
+    <p class="lead">A new AI prediction comes out every day, and it is hard to know which one to believe. Placar 2027 gathers the ten biggest, each with the signal that proves it happened, the date to check and what you do now. You say what you do and an AI shows the three that matter most to you.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-en.jpg" alt="Placar 2027: the 10 AI predictions and the signal that proves each one" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copy the request and start
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Watch the videos</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and no coding: you paste a request into the AI you already use.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Works offline: the scoreboard on this page keeps your marks on your device.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>10 predictions, each with a public source and a date (read on Nov 28, 2026).</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Three AI chips on a podium, like a championship scoreboard" width="1200" height="800"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== IN ONE SENTENCE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">In one sentence</p>
+  <p class="frase"><strong>You want to know what AI will change in 2027 without falling for hype or panic.</strong> Placar 2027 is a free kit that turns each prediction into three things you can check:</p>
+  <ul class="tres-j">
+    <li><b>the signal</b>: the fact that proves the prediction happened;</li>
+    <li><b>the date</b>: by when to check (Dec 31, 2027);</li>
+    <li><b>what to do now</b>: one action for each prediction, useful even if it fails.</li>
+  </ul>
+  <p class="mut">You mark the scoreboard and, at the end of 2027, you know how many came true.</p>
+</div></div></section>
+
+<!-- ========== WHO IT IS FOR ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Who it is for</p>
+  <h2>It is for you if…</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-estudante.jpg" alt="Student at night with a laptop and notebooks" loading="lazy" width="760" height="507">
+      <h3>You are starting your career</h3>
+      <p>Entry-level jobs are the first to shrink. In 30 days you build a portfolio with 3 complete pieces of work done with AI.</p>
+      <p class="usa">Your 3: <b>predictions 3, 4 and 1</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-escritorio.jpg" alt="Office worker checking a spreadsheet" loading="lazy" width="760" height="507">
+      <h3>You work in an office</h3>
+      <p>Admin, finance, legal, marketing. You hand 2 tasks to an agent, check them, measure the time saved and take the number to your boss.</p>
+      <p class="usa">Your 3: <b>predictions 4, 3 and 9</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-empresa.jpg" alt="Small business owner at the counter with a tablet" loading="lazy" width="760" height="507">
+      <h3>You own or run a business</h3>
+      <p>You put an agent on a repetitive process, with the 5 safeguards, and decide by the cost of each completed task whether to expand or cancel.</p>
+      <p class="usa">Your 3: <b>predictions 4, 8 and 2</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-dev.jpg" alt="Programmer in front of two monitors at night" loading="lazy" width="760" height="507">
+      <h3>You code or already use agents</h3>
+      <p>You measure the biggest task the agent finishes without you, add a status note and a watcher to long jobs and keep a backup model ready.</p>
+      <p class="usa">Your 3: <b>predictions 1, 4 and 8</b></p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-curioso.jpg" alt="Man reading on his phone on the couch at home, relaxed" loading="lazy" width="760" height="507">
+      <h3>You just want to understand, without panic</h3>
+      <p>You read the scoreboard, follow the source of 3 predictions, mark what changed and talk with your family about jobs.</p>
+      <p class="usa">Your 3: <b>predictions 1, 3 and 7</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== HOW IT WORKS ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo"><img src="../assets/banner-grade-en.jpg" alt="Placar 2027: the prediction, the signal, the date, what to do, your profile and your scoreboard" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">How it works</p>
+  <h2>How it works, in 3 steps</h2>
+  <p class="sub">You talk about yourself. The AI does the reading. The scoreboard keeps the count.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>You say what you do</h3></header>
+      <div class="quem"><span class="tag">You</span><p>Paste the request into an AI and answer: your job, your routine and whether you already use AI.</p></div>
+      <p class="porque"><span>Why</span>The same prediction weighs differently for a student and for a shop owner.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>The AI reads the board and picks your 3</h3></header>
+      <div class="quem"><span class="tag ia">The AI</span><p>Reads the 10 predictions and tells you which 3 matter most to you, the signal for each, where to check and a 30-day plan, one action per week.</p></div>
+      <p class="porque"><span>Why</span>The request forbids treating predictions as facts and making up numbers: it uses only what is on the scoreboard, with the date.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>You mark the board and check on the dates</h3></header>
+      <div class="quem"><span class="tag">You</span><p>When a signal shows up, mark the prediction: happened, partly, not yet or won't happen.</p></div>
+      <div class="quem"><span class="tag prog">The board</span><p>Adds up the points (happened is worth 1, partly is worth half) and keeps your marks on your device.</p></div>
+      <p class="porque"><span>Why</span>At the end of 2027 you know, by your own count, what really changed.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== THE 10 PREDICTIONS ========== -->
+<section id="jeitos"><div class="wrap">
+  <p class="kicker">The 10 predictions</p>
+  <h2>Ten predictions. One signal for each.</h2>
+  <p class="sub">Each band has the prediction, the fact that proves it, where things stand today and what you do now. Mark your scoreboard with the buttons: the count stays on this device only.</p>
+
+  <div class="diag" data-placar-anim>
+    <div class="ctl"><span>The scoreboard lights up</span><button type="button" data-btn>Pause</button></div>
+    <svg viewBox="0 0 360 452" role="img" aria-label="Animation: the ten lines of the scoreboard light up one by one">
+      <g class="ln" transform="translate(10,10)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">1</text><text x="44" y="24">AI builds AI</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,54)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">2</text><text x="44" y="24">Robots on shift</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,98)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">3</text><text x="44" y="24">The job entry door</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,142)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">4</text><text x="44" y="24">Agents at work</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,186)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">5</text><text x="44" y="24">OpenAI's device</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,230)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">6</text><text x="44" y="24">AI glasses</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,274)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">7</text><text x="44" y="24">Robotaxis worldwide</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,318)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">8</text><text x="44" y="24">AI's energy</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,362)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">9</text><text x="44" y="24">AI does science</text><circle cx="318" cy="18" r="7"/></g>
+      <g class="ln" transform="translate(10,406)"><rect width="340" height="36" rx="9"/><text class="nn" x="14" y="24">10</text><text x="44" y="24">Generated worlds</text><circle cx="318" cy="18" r="7"/></g>
+    </svg>
+  </div>
+
+  <div class="contador" aria-live="polite">
+    <p class="pts">Your score: <b id="pontos">0</b> of 10 points</p>
+    <p class="conta" id="conta">✅ 0 · 🟡 0 · ⏳ 10 · ❌ 0</p>
+  </div>
+
+  <div class="prevs">
+
+    <article class="prev" id="p1">
+      <div class="prev-lado">
+        <p class="prev-num">1</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 1" data-id="1">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>AI starts building the next AI</h3>
+        <p class="bom">AI systems take on a big share of the research that creates the next models, and the pace of improvement speeds up.</p>
+        <div class="campo"><span>The signal that proves it</span><p>A big company announces an "automated AI researcher" (not just an intern) or shows that AI does most of the research behind a new model.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>OpenAI says it reached the "automated research intern" (3.1 agent days per human day, in mid-August) and aims for the automated researcher in March 2028. At Anthropic, more than 80% of the code merged in May 2026 was written by Claude. The authors of the AI 2027 scenario now see a superhuman AI researcher as likely in 2027.</p></div>
+        <div class="campo"><span>What to do now</span><p>Stop measuring AI by the model of the month: measure it by the size of the task it finishes on its own in your work. Write down today the biggest task it completes without you and repeat the measurement every 3 months.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>The acceleration numbers come from the companies themselves and are preliminary.</p></div>
+        <p class="origem">Where to check: official OpenAI and Anthropic blogs; AI Futures Project (AI 2027 scenario); METR. See also <a href="https://inematds.github.io/relogio-2027/guia/en/" target="_blank" rel="noopener">Relógio 2027</a>, the sister kit that redoes the math of the AI 2027 scenario.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p2">
+      <div class="prev-lado">
+        <p class="prev-num">2</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 2" data-id="2">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Humanoid robots leave the demo and go to work</h3>
+        <p class="bom">Humanoids go from a few hundred in testing to thousands working in factories and warehouses; the home comes later.</p>
+        <div class="campo"><span>The signal that proves it</span><p>A company confirms paid deliveries to outside customers by the thousands, with robots working real shifts.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>In April 2026, 1X opened a factory for 10,000 robots in its first year and aims for more than 100,000 a year by the end of 2027 (the NEO costs US$ 20,000 or US$ 499 a month). Tesla talks about delivering Optimus to outside companies around the end of 2027. In Anthropic's simulated robot test (RoboDojo), Claude Fable 5.2 scored 64.9% against 27.6% for the model from 10 weeks earlier.</p></div>
+        <div class="campo"><span>What to do now</span><p>If you work in operations, warehousing or maintenance: learn to supervise and correct machines, not just operate them. Whoever can teach and check the robot stays on the shift.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>A factory target is not a delivery; RoboDojo is an internal test in simulation.</p></div>
+        <p class="origem">Where to check: announcements from 1X, Tesla, Figure, Boston Dynamics/Hyundai, Agility and Unitree; quarterly reports.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p3">
+      <div class="prev-lado">
+        <p class="prev-num">3</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 3" data-id="3">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>The entry door to jobs gets smaller</h3>
+        <p class="bom">AI's effect on jobs shows up in the data, first as fewer openings for beginners, and slowly moves up to higher positions.</p>
+        <div class="campo"><span>The signal that proves it</span><p>Studies with payroll data show the drop in hiring of young people in exposed occupations growing and reaching older age groups.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>Young people aged 22 to 25 in the most exposed occupations have employment about 19% below expected, because of less hiring (Stanford, August 2026). At Anthropic, juniors fell from 27% to 9% of technical hires. AI was cited in 121,401 job cuts in the US from January to October 2026. There is still no proof of mass unemployment.</p></div>
+        <div class="campo"><span>What to do now</span><p>Don't compete with AI for junior tasks: show that you deliver the whole job using AI, with proof (a portfolio of 3 real deliveries made with an agent, plus the before and after).</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>The measured effect is less hiring, not mass layoffs.</p></div>
+        <p class="origem">Where to check: Stanford Digital Economy Lab ("Canaries in the Coal Mine"); Challenger, Gray &amp; Christmas layoff reports; employment data from your country.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p4">
+      <div class="prev-lado">
+        <p class="prev-num">4</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 4" data-id="4">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Agents start doing the whole job</h3>
+        <p class="bom">After doing tasks and projects, agents (AIs that act on their own on the computer) get goals and handle whole roles for days, like a teammate.</p>
+        <div class="campo"><span>The signal that proves it</span><p>Ordinary companies (not only AI companies) give agents their own accounts (email, calendar, folders) to handle an ongoing role, with measured results.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>The big three already sell agents that keep working after you close your computer. Gartner predicts that more than 40% of agentic AI projects (projects with agents) will be canceled by the end of 2027, because of cost, unclear value or weak risk control.</p></div>
+        <div class="campo"><span>What to do now</span><p>Before adding more agents, add the <a href="#travas">5 safeguards</a>: cost per completed task, status note, watcher, proof it was done and a plan for when it fails. That is what separates the project that stays from the 40% that get canceled.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Gartner is talking about canceled projects, not about the technology failing.</p></div>
+        <p class="origem">Where to check: agent launches from OpenAI, Google and Anthropic; Gartner research on agentic AI.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p5">
+      <div class="prev-lado">
+        <p class="prev-num">5</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 5" data-id="5">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>OpenAI's first device</h3>
+        <p class="bom">OpenAI launches its first physical device, made with Jony Ive's team (the iPhone designer), without trying to replace the phone.</p>
+        <div class="campo"><span>The signal that proves it</span><p>The device is on sale and reaching homes.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>In a court filing, OpenAI said the device will not reach customers before the end of February 2027 and will not be called "io". Shape and price are still rumors.</p></div>
+        <div class="campo"><span>What to do now</span><p>Nothing to buy yet. Practice the habit these devices ask for: asking the AI out loud, in full sentences, with the goal and the deadline.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Shape and price have not been confirmed by OpenAI.</p></div>
+        <p class="origem">Where to check: official OpenAI announcements; tech press.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p6">
+      <div class="prev-lado">
+        <p class="prev-num">6</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 6" data-id="6">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>The AI glasses war</h3>
+        <p class="bom">Meta, Google, Samsung and Apple compete with AI glasses that see what you see and hear what you hear; chat stops being the only way to use AI.</p>
+        <div class="campo"><span>The signal that proves it</span><p>Three or more big brands selling AI glasses in stores, and Apple unveiling its own.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>On Nov 12, 2026, Samsung and Google opened pre-orders for glasses with Gemini starting at US$ 395, with no display. Meta already sells AI glasses.</p></div>
+        <div class="campo"><span>What to do now</span><p>Think of the part of your work that happens away from the desk (visits, job sites, the counter, the classroom): that is where AI glasses come in first. List 3 moments when you wanted help without taking your phone out of your pocket.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>AI glasses may stay niche; sales grew, but the pace slowed in 2026.</p></div>
+        <p class="origem">Where to check: stores and announcements from Meta, Google/Samsung and Apple.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p7">
+      <div class="prev-lado">
+        <p class="prev-num">7</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 7" data-id="7">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Driverless taxis in cities around the world</h3>
+        <p class="bom">Robotaxis stop being a novelty of a few American cities and start operating in big cities in several countries.</p>
+        <div class="campo"><span>The signal that proves it</span><p>Commercial driverless rides open to the public outside the US and China (Tokyo, London or Europe).</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>Waymo gives more than half a million rides a week (September 2026) and announced Tokyo for 2027.</p></div>
+        <div class="campo"><span>What to do now</span><p>If you make a living from transport or delivery, watch for robotaxis arriving in a city in your country: that is the signal to plan your next source of income with 2 to 3 years of lead time.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Each country has its own law; reaching Tokyo does not mean reaching Brazil.</p></div>
+        <p class="origem">Where to check: Waymo blog; announcements from Tesla, Zoox, Baidu Apollo Go and Pony.ai.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p8">
+      <div class="prev-lado">
+        <p class="prev-num">8</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 8" data-id="8">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>The compute boom becomes an energy problem</h3>
+        <p class="bom">AI companies spend like never before on data centers, and the bottleneck stops being money or chips and becomes electric power.</p>
+        <div class="campo"><span>The signal that proves it</span><p>Data centers of 1 gigawatt or more running (1 GW is close to a large nuclear reactor) and news of projects delayed for lack of power.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>Microsoft, Google, Amazon and Meta add up to about US$ 725 billion of planned investment for 2026. The Stargate in Abilene (Texas) goes up to 1.2 GW; Meta's Hyperion aims for 5 GW around 2032.</p></div>
+        <div class="campo"><span>What to do now</span><p>Expect cheaper AI per task, but with queues and limits at peak hours. Always have a backup model (another service or a model on your own computer) for work that cannot stop.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Planned capacity is not capacity switched on; some projects overlap.</p></div>
+        <p class="origem">Where to check: quarterly results from Microsoft, Google, Amazon and Meta; Stargate (OpenAI) and Meta announcements.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p9">
+      <div class="prev-lado">
+        <p class="prev-num">9</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 9" data-id="9">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>AI starts doing real science</h3>
+        <p class="bom">AI goes from helper to author of discoveries in math, medicine and materials; the bottleneck becomes our ability to check it all.</p>
+        <div class="campo"><span>The signal that proves it</span><p>A drug whose target and molecule came from AI passes phase 3 (the last trial in people before approval), or a major scientific result made by AI is accepted by the community.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>Insilico's rentosertib (for pulmonary fibrosis) has been in phase 3 since September 2026; the company says the target and molecule came from generative AI. OpenAI for Science aims to reach, by 2030, the science of 2050.</p></div>
+        <div class="campo"><span>What to do now</span><p>In your work, the edge goes to whoever checks well: build the habit of asking the AI for the source and the test behind each answer, and of spot-checking one item.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Phase 3 can fail; several AI results in math are still debated.</p></div>
+        <p class="origem">Where to check: Nature and Science journals; announcements from Insilico, Isomorphic Labs, OpenAI for Science and Google DeepMind.</p>
+      </div>
+    </article>
+
+    <article class="prev" id="p10">
+      <div class="prev-lado">
+        <p class="prev-num">10</p>
+        <p class="prev-data">Check by <b>Dec 31, 2027</b></p>
+        <p class="marcar-rot">Your scoreboard</p>
+        <div class="marcar" role="group" aria-label="Your scoreboard for prediction 10" data-id="10">
+          <button type="button" data-s="aconteceu" aria-pressed="false">✅ Happened</button><button type="button" data-s="parcial" aria-pressed="false">🟡 Partly</button><button type="button" data-s="ainda-nao" aria-pressed="false">⏳ Not yet</button><button type="button" data-s="nao-vai" aria-pressed="false">❌ Won't happen</button>
+        </div>
+      </div>
+      <div class="prev-txt">
+        <h3>Whole worlds generated by AI</h3>
+        <p class="bom">AI generates interactive worlds in real time, with sound and characters; the biggest use may be training robots and agents, not just games.</p>
+        <div class="campo"><span>The signal that proves it</span><p>People spending hours in an AI-generated world (a popular game) or robots trained in these worlds working in the real world.</p></div>
+        <div class="campo"><span>Where we stand (Nov 28, 2026)</span><p>Google DeepMind announced Genie 4 on Oct 27, 2026: an interactive world in real time, with audio, still a research preview.</p></div>
+        <div class="campo"><span>What to do now</span><p>If you teach, train or sell: imagine your class, your training or your product as a place where people walk in and practice. Write down one idea; when the tool opens up, you will already know what to test.</p></div>
+        <div class="campo cuidado"><span>Caution</span><p>Today these worlds stay coherent for only a few minutes.</p></div>
+        <p class="origem">Where to check: Google DeepMind (Genie), Runway, World Labs.</p>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th>No.</th><th>Prediction</th><th>The signal that proves it</th><th>Check by</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>AI builds the next AI</td><td>"Automated AI researcher" announced</td><td>Dec 31, 2027</td></tr>
+      <tr><td>2</td><td>Humanoids go to work</td><td>Thousands delivered to customers, on shift</td><td>Dec 31, 2027</td></tr>
+      <tr><td>3</td><td>Smaller entry door</td><td>Hiring drop reaches older age groups</td><td>Dec 31, 2027</td></tr>
+      <tr><td>4</td><td>Agents do the whole job</td><td>An ordinary company gives an agent its own account</td><td>Dec 31, 2027</td></tr>
+      <tr><td>5</td><td>OpenAI's device</td><td>On sale and reaching homes</td><td>Dec 31, 2027</td></tr>
+      <tr><td>6</td><td>AI glasses</td><td>3 brands in stores and Apple unveils its own</td><td>Dec 31, 2027</td></tr>
+      <tr><td>7</td><td>Robotaxis worldwide</td><td>Public rides outside the US and China</td><td>Dec 31, 2027</td></tr>
+      <tr><td>8</td><td>Energy becomes the bottleneck</td><td>A 1 GW data center running; project delayed by power</td><td>Dec 31, 2027</td></tr>
+      <tr><td>9</td><td>AI does science</td><td>An AI-born drug passes phase 3</td><td>Dec 31, 2027</td></tr>
+      <tr><td>10</td><td>AI-generated worlds</td><td>A popular game or a robot trained in these worlds</td><td>Dec 31, 2027</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== KEY QUESTIONS ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Key questions</p>
+  <h2>Three questions everyone asks</h2>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>1</span>What if none of this happens?</h3>
+  <p class="sub">Then the scoreboard shows it, and that is an answer too. A prediction is not a fact: it is what companies and researchers say they expect.</p>
+  <figure class="largo m"><img src="../assets/q-medir.jpg" alt="Person in the stands looking at a scoreboard with lit and unlit lines" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco"><h3>The scoreboard measures, it doesn't root</h3><p>Each prediction has a clear signal and a date. If the signal does not show up by Dec 31, 2027, you mark "won't happen" and that's it. Nobody gains anything if you believe.</p></div>
+    <div class="bloco"><h3>The action is worth it anyway</h3><p>Measuring what AI does on its own, checking its answers, having a plan B: each "what to do now" helps even if the prediction fails.</p></div>
+  </div>
+  <p class="analogia"><b>Like everyday life:</b> the forecast says 80% chance of rain. You take the umbrella and, at night, you look at whether it rained. No need to believe or fear: just check.</p>
+  </div>
+
+  <div class="questao">
+  <h3 class="q-tit"><span>2</span>Will AI take my job in 2027?</h3>
+  <p class="sub">What the data shows today is a smaller entry door, not mass unemployment.</p>
+  <figure class="largo m"><img src="../assets/q-emprego.jpg" alt="Young woman with a backpack in front of the nearly closed door of an office building" loading="lazy" width="1200" height="800"></figure>
+  <div class="duas">
+    <div class="bloco"><h3>What is already measured</h3>
+      <p class="medido">Young people aged 22 to 25 in the most exposed occupations: employment about 19% below expected (Stanford, August 2026).</p>
+      <p class="medido">At Anthropic, juniors fell from 27% to 9% of technical hires.</p>
+      <p class="medido">AI was cited in 121,401 job cuts in the US from January to October 2026.</p></div>
+    <div class="bloco"><h3>What that means</h3><p>The drop is in hiring, not layoffs: people already inside feel it less, newcomers find fewer openings. There is still no proof of mass unemployment.</p><p>What helps: showing that you deliver the whole job using AI, with 3 real deliveries and the before and after.</p></div>
+  </div>
+  <p class="analogia"><b>Like everyday life:</b> someone removed the first step of the staircase. Those who already climbed keep going; newcomers need a stool to reach the second step. The portfolio is that stool.</p>
+  </div>
+
+  <div class="questao" id="travas">
+  <h3 class="q-tit"><span>3</span>I'll use agents: where do I start without joining the canceled 40%?</h3>
+  <p class="sub">Gartner predicts that more than 40% of agentic AI projects will be canceled by the end of 2027 (Gartner, June 2025). The project that stays is not the one with the most agents: it is the one that adds these 5 safeguards before growing.</p>
+  <figure class="largo m"><img src="../assets/q-travas.jpg" alt="Desk with a receipt, a maintenance log, a kitchen timer, a note and a calculator" loading="lazy" width="1200" height="800"></figure>
+  <ol class="travas">
+    <li><p><b>Cost per completed task.</b> What each finished and accepted task costs, adding the failed attempts and your time checking. <i>Like a restaurant measuring the cost of each dish, not the day's gas.</i></p></li>
+    <li><p><b>Status note.</b> The agent writes down what it did, what is left and what must not change, so someone else can continue without redoing. <i>Like a hospital shift handover.</i></p></li>
+    <li><p><b>Watcher.</b> A simple program checks whether the work moved forward and alerts you when it stopped or finished. <i>Like the oven timer.</i></p></li>
+    <li><p><b>Proof it was done.</b> "Done" only counts with proof: the test that passed, the file that exists, the number checked. <i>Like a receipt, not a promise to pay.</i></p></li>
+    <li><p><b>A plan for when it fails.</b> Each failure becomes one line: what broke and the smallest fix. After about 10 lines the pattern shows up. <i>Like a car's maintenance log.</i></p></li>
+  </ol>
+  </div>
+</div></section>
+
+<!-- ========== BEFORE YOU INSTALL ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Before you install</p>
+  <h2>What you need, and what the scoreboard does not promise</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>You need</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>To mark the scoreboard: just this page.</strong><span>Nothing to install. Once open, it works without internet, and your marks stay on your device.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>For your 3 predictions: an AI that opens links.</strong><span>Claude, ChatGPT or Gemini, whichever you already use. The request tells it to read the scoreboard online; if yours does not open links, download the ZIP and attach it to the chat.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>The scoreboard does not promise</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>To get the future right.</strong><span>These are other people's predictions, not facts.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>To tell you whether your job is safe.</strong><span>It shows signals and actions, not destiny.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>To update itself.</strong><span>The numbers were read on Nov 28, 2026; after that, check the sources of each prediction.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== IN PRACTICE ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">In practice</p>
+  <h2>To start, paste this request into your AI</h2>
+  <ol class="tres">
+    <li><p>Open the AI you already use (Claude, ChatGPT or Gemini), on the website or in the app, in a new chat.</p></li>
+    <li><p>Paste the request. It reads the scoreboard and asks what you do.</p></li>
+    <li><p>Answer and get your 3 predictions, the signal for each and a 30-day plan. Then mark the scoreboard <a href="#jeitos">on this page</a>.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>The text is for the AI. You just need to copy it.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copy the request</span></button>
+    </div>
+<pre id="pedidoTxt">Read Placar 2027: https://github.com/inematds/placar-ia-2027 (files placar.json and PREPARE-SE.md; they are in Portuguese, answer me in English).
+These are 10 AI predictions for 2027, each with the signal that proves it, the date to check and what to do now.
+
+1. Before anything else, ask me what I do (job, routine, whether I use AI today).
+2. Tell me, in plain language, which 3 predictions matter most to me and why.
+3. For each one, the signal I should follow and where to check it.
+4. Build a 30-day plan, one action per week, that fits my routine.
+5. If I use or will use agents, tell me which of the 5 safeguards in PREPARE-SE.md I am missing.
+Do not treat predictions as facts and do not make up numbers: use only the ones on the scoreboard, with the date.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+  <div class="cartoes3">
+    <div class="bloco"><h3>Just want to understand, without installing?</h3><p class="mut">The scoreboard on this page already works in your browser: read the 10 bands and press the buttons. You don't need an account or an AI for that.</p></div>
+    <div class="bloco"><h3>Where to download?</h3><p class="mut">There is no installer: it is a folder with the scoreboard, the text of the 5 safeguards and a small program. <a href="https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip">Download the kit ZIP</a> or see the <a href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">repository</a>.</p></div>
+    <div class="bloco"><h3>Is it technical?</h3><p class="mut">How to use the scoreboard in the terminal, the tests and the sources for each prediction are in the <a href="https://github.com/inematds/placar-ia-2027/blob/main/README.en.md#technical-installation" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VIDEOS ========== -->
+<section id="video" hidden><div class="wrap">
+  <p class="kicker">Videos</p>
+  <h2>Understand it in a few minutes</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+</div></section>
+
+<!-- ========== MEASURED ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Measured</p>
+  <h2>The numbers that already exist, with source and date</h2>
+  <div class="numeros">
+    <div class="numero"><b>19%</b><span>below expected: employment of people aged 22 to 25 in the occupations most exposed to AI.</span><small>Stanford, August 2026</small></div>
+    <div class="numero"><b>27% → 9%</b><span>was the drop in the share of juniors in Anthropic's technical hires.</span><small>Anthropic, read on Nov 28, 2026</small></div>
+    <div class="numero"><b>40%</b><span>or more of agentic AI projects will be canceled by the end of 2027. This is a prediction, not a measurement.</span><small>Gartner, June 2025</small></div>
+    <div class="numero"><b>64.9% × 27.6%</b><span>in the simulated robot test: Claude Fable 5.2 against the model from 10 weeks earlier.</span><small>Anthropic, internal test in simulation</small></div>
+    <div class="numero"><b>500K</b><span>driverless rides a week, or more.</span><small>Waymo, September 2026</small></div>
+    <div class="numero"><b>US$ 725B</b><span>of planned investment for 2026 by Microsoft, Google, Amazon and Meta, combined.</span><small>Company forecasts, read on Nov 28, 2026</small></div>
+  </div>
+  <p class="sub">Each number comes from the scoreboard, with the public source and the date it was read. None was measured by INEMA: the kit gathers them, dates them and points to where to check.</p>
+</div></section>
+
+<!-- ========== FAQ ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">FAQ</p>
+  <h2>Questions before you start</h2>
+  <div class="faq">
+    <details><summary>Do I need to code?</summary><p>No. To mark, use the buttons on this page. For your 3 predictions, paste the request into the AI you already use.</p></details>
+    <details><summary>Does it cost anything?</summary><p>The kit is free and open. The request uses the AI you already have, on the plan you already use.</p></details>
+    <details><summary>Where are my marks kept?</summary><p>Only in your browser, on this device. Nothing is sent. If you clear your browser data or switch devices, the scoreboard goes back to zero.</p></details>
+    <details><summary>Where do the predictions come from?</summary><p>From what companies, researchers and the AI 2027 scenario say they expect for 2027. Each band says where to check, and each number has its source and date.</p></details>
+    <details><summary>When is the scoreboard updated?</summary><p>By hand, with the date it was read. This version was read on Nov 28, 2026. At the end of 2027 the result is marked and published.</p></details>
+    <details><summary>How is it different from Relógio 2027?</summary><p><a href="https://inematds.github.io/relogio-2027/guia/en/" target="_blank" rel="noopener">Relógio 2027</a> redoes the math of the AI 2027 scenario. Placar follows 10 predictions and says what to do with each one.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== CLOSING ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>Which of the 10 predictions do you think happens first?</h2>
+  <p>Mark your guess on the scoreboard and find other free kits at <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, right on the internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Go to the request</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Footer">
+    <span>Placar 2027 · an INEMA kit</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/placar-ia-2027" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <span>A prediction is not a fact. Read on Nov 28, 2026.</span>
+</div></footer>
+
+<script>
+(function(){
+  
+  var T={tema:'Switch theme', copiado:'Copied', avisoCopia:'Request copied.', selecione:'Select the text and copy it', pausar:'Pause', repetir:'Replay', dec:'.'};
+  window.PLACAR_T=T;
+
+  
+  var KT='placar-ia-2027-tema', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? '🌙' : '☀️'; }
+  try{ if(localStorage.getItem(KT)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(KT, l?'light':'dark'); }catch(e){}
+  });
+
+  
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopia; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+
+  
+  var KP='placar-ia-2027-marcas', marcas={};
+  try{ var bruto=localStorage.getItem(KP); if(bruto){ var lido=JSON.parse(bruto); if(lido && typeof lido==='object') marcas=lido; } }catch(e){ marcas={}; }
+  var grupos=[].slice.call(document.querySelectorAll('.marcar[data-id]'));
+  var pts=document.getElementById('pontos'), conta=document.getElementById('conta');
+  function estado(id){ var s=marcas[id]; return (s==='aconteceu'||s==='parcial'||s==='nao-vai')?s:'ainda-nao'; }
+  function grava(){ try{ localStorage.setItem(KP, JSON.stringify(marcas)); }catch(e){} }
+  function pinta(){
+    var c={'aconteceu':0,'parcial':0,'ainda-nao':0,'nao-vai':0};
+    grupos.forEach(function(g){
+      var id=g.getAttribute('data-id'), s=estado(id); c[s]++;
+      [].forEach.call(g.querySelectorAll('button'),function(x){ x.setAttribute('aria-pressed', x.getAttribute('data-s')===s ? 'true':'false'); });
+    });
+    var p=c['aconteceu']+c['parcial']*0.5;
+    pts.textContent=String(p).replace('.',T.dec);
+    conta.textContent='✅ '+c['aconteceu']+' · 🟡 '+c['parcial']+' · ⏳ '+c['ainda-nao']+' · ❌ '+c['nao-vai'];
+  }
+  grupos.forEach(function(g){
+    g.addEventListener('click',function(ev){
+      var x=ev.target.closest('button'); if(!x) return;
+      var id=g.getAttribute('data-id'), s=x.getAttribute('data-s');
+      if(marcas[id]===s){ delete marcas[id]; } else if(s==='ainda-nao'){ delete marcas[id]; } else { marcas[id]=s; }
+      grava(); pinta();
+    });
+  });
+  pinta();
+})();
+</script>
+<script>
+
+(function(){
+  var el=document.querySelector('[data-placar-anim]'); if(!el) return;
+  var T=window.PLACAR_T||{pausar:'Pause',repetir:'Replay'};
+  var lns=[].slice.call(el.querySelectorAll('.ln')), btn=el.querySelector('[data-btn]');
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var PASSO=380, SEGURA=2600, APAGA=700, TOTAL=lns.length*PASSO+SEGURA+APAGA;
+  var t=0, vis=false, play=!reduz, rodando=false, ult=0, umaVez=false;
+  function desenha(tt){
+    var acesas = tt < lns.length*PASSO+SEGURA ? Math.min(lns.length, Math.floor(tt/PASSO)+1) : 0;
+    lns.forEach(function(l,i){ l.classList.toggle('on', i<acesas); });
+  }
+  function tudo(){ lns.forEach(function(l){ l.classList.add('on'); }); }
+  if(reduz){ tudo(); btn.textContent=T.repetir; } else { desenha(0); }
+  btn.addEventListener('click',function(){
+    if(reduz||!play){ if(reduz) umaVez=true; t=0; play=true; btn.textContent=T.pausar; }
+    else { play=false; btn.textContent=T.repetir; }
+    kick();
+  });
+  function kick(){ if(!rodando&&vis&&play){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){
+    if(!vis||!play){ rodando=false; return; }
+    t+=Math.min(64,now-ult); ult=now;
+    if(umaVez && t>=lns.length*PASSO){ tudo(); play=false; umaVez=false; btn.textContent=T.repetir; rodando=false; return; }
+    if(t>=TOTAL) t=0;
+    desenha(t); requestAnimationFrame(loop);
+  }
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ vis=e.isIntersecting; }); kick(); },{threshold:.15}).observe(el);
+  } else { vis=true; kick(); }
+})();
+</script>
+</body>
+</html>

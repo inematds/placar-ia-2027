@@ -1,0 +1,154 @@
+{
+  "versao": "1.0.0",
+  "lido_em": "2026-11-28",
+  "aviso": "Previsão não é fato. Cada número abaixo tem a fonte pública e a data em que foi lido; o resto é o que as empresas e os pesquisadores dizem que esperam para 2027.",
+  "previsoes": [
+    {
+      "id": 1,
+      "titulo": "A IA começa a construir a próxima IA",
+      "previsao": "Sistemas de IA passam a fazer parte grande da pesquisa que cria os próximos modelos, e o ritmo de melhora acelera.",
+      "sinal": "Uma empresa grande anuncia um 'pesquisador de IA automatizado' (não só estagiário) ou mostra que a IA faz a maior parte da pesquisa de um modelo novo.",
+      "onde_conferir": "Blogs oficiais da OpenAI e da Anthropic; atualizações do AI Futures Project (cenário AI 2027); METR (metr.org).",
+      "conferir_ate": "2027-12-31",
+      "estado": "A OpenAI diz que atingiu o 'estagiário de pesquisa automatizado' (3,1 dias de agente por dia humano, meados de agosto) e mira o pesquisador automatizado em março de 2028. Na Anthropic, mais de 80% do código mesclado em maio de 2026 foi escrito pelo Claude. Os autores do AI 2027 agora veem um pesquisador de IA sobre-humano como provável em 2027.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Pare de medir a IA pelo modelo do mês: meça pelo tamanho da tarefa que ela termina sozinha no seu trabalho. Anote hoje a maior tarefa que ela fecha sem você e repita a medida a cada 3 meses.",
+      "cautela": "Os números de aceleração vêm das próprias empresas e são preliminares."
+    },
+    {
+      "id": 2,
+      "titulo": "Robôs humanoides saem da demonstração e vão trabalhar",
+      "previsao": "Os humanoides passam de algumas centenas em teste para milhares trabalhando em fábricas e depósitos; a casa vem depois.",
+      "sinal": "Uma empresa confirma entregas pagas a clientes de fora em escala de milhares, com robô trabalhando no turno.",
+      "onde_conferir": "Comunicados da 1X, Tesla, Figure, Boston Dynamics/Hyundai, Agility e Unitree; relatórios trimestrais.",
+      "conferir_ate": "2027-12-31",
+      "estado": "A 1X abriu em abril de 2026 uma fábrica para 10 mil robôs no primeiro ano e mira mais de 100 mil por ano até o fim de 2027 (NEO a US$ 20 mil ou US$ 499 por mês). A Tesla fala em entregar o Optimus a empresas de fora por volta do fim de 2027. No teste da Anthropic com robô simulado (RoboDojo), o Claude Fable 5.2 fez 64,9% contra 27,6% do modelo de 10 semanas antes.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Se você trabalha com operação, depósito ou manutenção: aprenda a supervisionar e corrigir máquinas, não só a operar. Quem sabe ensinar e conferir o robô fica no turno.",
+      "cautela": "Meta de fábrica não é entrega; o RoboDojo é teste interno em simulação."
+    },
+    {
+      "id": 3,
+      "titulo": "A porta de entrada do emprego fica menor",
+      "previsao": "O efeito da IA no emprego aparece nos dados, primeiro como menos vagas para quem está começando, e sobe aos poucos para cargos acima.",
+      "sinal": "Pesquisas com dados de folha de pagamento mostram a queda de contratação de jovens nas profissões expostas crescendo e chegando a faixas de idade maiores.",
+      "onde_conferir": "Stanford Digital Economy Lab ('Canaries in the Coal Mine'); relatórios de demissões da Challenger, Gray & Christmas; dados de emprego do seu país.",
+      "conferir_ate": "2027-12-31",
+      "estado": "Jovens de 22 a 25 anos nas profissões mais expostas têm emprego cerca de 19% abaixo do esperado, por menos contratação (Stanford, agosto de 2026). Na Anthropic, júniores caíram de 27% para 9% das contratações técnicas. A IA foi citada em 121.401 cortes nos EUA de janeiro a outubro de 2026. Ainda não há prova de desemprego em massa.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Não dispute com a IA a tarefa de júnior: mostre que você entrega o trabalho inteiro usando IA, com prova (um portfólio de 3 entregas reais feitas com agente, e o antes e depois).",
+      "cautela": "O efeito medido é contratação menor, não demissão em massa."
+    },
+    {
+      "id": 4,
+      "titulo": "Agentes passam a fazer o trabalho inteiro",
+      "previsao": "Depois de fazer tarefas e projetos, os agentes recebem objetivos e cuidam de funções inteiras por dias, como um colega de equipe.",
+      "sinal": "Empresas comuns (não só as de IA) põem agentes com conta própria (e-mail, agenda, pastas) para cuidar de uma função contínua, com resultado medido.",
+      "onde_conferir": "Lançamentos de agentes da OpenAI, Google e Anthropic; pesquisas da Gartner sobre IA agêntica.",
+      "conferir_ate": "2027-12-31",
+      "estado": "Os três grandes já vendem agentes que seguem trabalhando depois que você fecha o computador. A Gartner prevê que mais de 40% dos projetos de IA agêntica serão cancelados até o fim de 2027, por custo, valor incerto ou controle de risco fraco.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Antes de pôr mais agentes, ponha as 5 travas do PREPARE-SE.md: custo por tarefa concluída, bilhete de estado, vigia, prova de que fez e plano para quando falha. É o que separa o projeto que fica dos 40% cancelados.",
+      "cautela": "A Gartner fala em cancelamento de projetos, não em fracasso da tecnologia."
+    },
+    {
+      "id": 5,
+      "titulo": "O primeiro aparelho da OpenAI",
+      "previsao": "A OpenAI lança seu primeiro aparelho físico, feito com o time de Jony Ive (o designer do iPhone), sem querer substituir o celular.",
+      "sinal": "O aparelho está à venda e chega às casas.",
+      "onde_conferir": "Anúncios oficiais da OpenAI; imprensa de tecnologia.",
+      "conferir_ate": "2027-12-31",
+      "estado": "Em declaração num tribunal, a OpenAI disse que o aparelho não chega aos clientes antes do fim de fevereiro de 2027 e não vai se chamar 'io'. Formato e preço ainda são boato.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Nada a comprar ainda. Treine o hábito que esses aparelhos pedem: pedir à IA falando, em frases completas, com o objetivo e o prazo.",
+      "cautela": "Formato e preço não foram confirmados pela OpenAI."
+    },
+    {
+      "id": 6,
+      "titulo": "A guerra dos óculos com IA",
+      "previsao": "Meta, Google, Samsung e Apple disputam óculos com IA que vê o que você vê e ouve o que você ouve; o chat deixa de ser o único jeito de usar IA.",
+      "sinal": "Três ou mais marcas grandes vendendo óculos com IA no varejo, e a Apple apresentando os dela.",
+      "onde_conferir": "Lojas e anúncios da Meta, Google/Samsung e Apple.",
+      "conferir_ate": "2027-12-31",
+      "estado": "Samsung e Google abriram em 12/11/2026 a pré-venda de óculos com Gemini a partir de US$ 395, sem tela. A Meta já vende óculos com IA.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Pense no seu trabalho que acontece longe da mesa (visita, obra, balcão, sala de aula): é ali que a IA de óculos entra primeiro. Liste 3 momentos em que você queria uma ajuda sem tirar o celular do bolso.",
+      "cautela": "Óculos com IA podem continuar nicho; vendas cresceram, mas o ritmo caiu em 2026."
+    },
+    {
+      "id": 7,
+      "titulo": "Táxi sem motorista em cidades do mundo todo",
+      "previsao": "O robotáxi deixa de ser novidade de poucas cidades americanas e passa a operar em grandes cidades de vários países.",
+      "sinal": "Viagens comerciais sem motorista abertas ao público fora dos EUA e da China (Tóquio, Londres ou Europa).",
+      "onde_conferir": "Blog da Waymo; anúncios da Tesla, Zoox, Baidu Apollo Go e Pony.ai.",
+      "conferir_ate": "2027-12-31",
+      "estado": "A Waymo faz mais de meio milhão de viagens por semana (setembro de 2026) e anunciou Tóquio para 2027.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Se você vive de transporte ou entrega, acompanhe quando o robotáxi chegar a uma cidade do seu país: é o sinal para planejar a próxima fonte de renda com 2 a 3 anos de folga.",
+      "cautela": "Cada país tem sua lei; chegar a Tóquio não quer dizer chegar ao Brasil."
+    },
+    {
+      "id": 8,
+      "titulo": "A explosão da computação vira questão de energia",
+      "previsao": "As empresas de IA gastam como nunca em centros de dados, e o gargalo deixa de ser dinheiro ou chip e passa a ser energia elétrica.",
+      "sinal": "Centros de dados de 1 gigawatt ou mais funcionando (1 GW é perto de um reator nuclear grande) e notícias de projeto atrasado por falta de energia.",
+      "onde_conferir": "Resultados trimestrais de Microsoft, Google, Amazon e Meta; anúncios do Stargate (OpenAI) e da Meta.",
+      "conferir_ate": "2027-12-31",
+      "estado": "Microsoft, Google, Amazon e Meta somam cerca de US$ 725 bilhões de investimento previsto para 2026. O Stargate de Abilene (Texas) vai até 1,2 GW; o Hyperion da Meta mira 5 GW por volta de 2032.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Conte com IA mais barata por tarefa, mas com fila e limite nos horários de pico. Tenha sempre um plano B de modelo (outro serviço ou um modelo local) para o trabalho que não pode parar.",
+      "cautela": "Capacidade planejada não é capacidade ligada; alguns projetos se sobrepõem."
+    },
+    {
+      "id": 9,
+      "titulo": "A IA começa a fazer ciência de verdade",
+      "previsao": "A IA passa de ajudante a autora de descobertas em matemática, remédios e materiais; o gargalo vira a gente conseguir conferir tudo.",
+      "sinal": "Um remédio cujo alvo e molécula vieram de IA passa na fase 3, ou um resultado científico grande feito por IA é aceito pela comunidade.",
+      "onde_conferir": "Revistas Nature e Science; comunicados da Insilico, Isomorphic Labs, OpenAI for Science e Google DeepMind.",
+      "conferir_ate": "2027-12-31",
+      "estado": "O rentosertib (fibrose pulmonar), da Insilico, está em fase 3 desde setembro de 2026; a empresa diz que alvo e molécula vieram de IA generativa. A OpenAI for Science mira chegar em 2030 com a ciência de 2050.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "No seu trabalho, a vantagem vai para quem confere bem: crie o hábito de pedir à IA a fonte e o teste de cada resposta, e de checar um item por amostra.",
+      "cautela": "Fase 3 pode falhar; vários resultados de IA em matemática ainda são discutidos."
+    },
+    {
+      "id": 10,
+      "titulo": "Mundos inteiros gerados por IA",
+      "previsao": "A IA gera mundos interativos em tempo real, com som e personagens; o uso maior pode ser treinar robôs e agentes, não só jogos.",
+      "sinal": "Pessoas passando horas em um mundo gerado por IA (um jogo popular) ou robôs treinados nesses mundos funcionando no mundo real.",
+      "onde_conferir": "Google DeepMind (Genie), Runway, World Labs.",
+      "conferir_ate": "2027-12-31",
+      "estado": "O Google DeepMind anunciou o Genie 4 em 27/10/2026: mundo interativo em tempo real, com áudio, ainda em prévia de pesquisa.",
+      "estado_em": "2026-11-28",
+      "fazer_agora": "Se você ensina, treina ou vende: imagine sua aula, seu treinamento ou seu produto como um lugar onde a pessoa entra e pratica. Anote uma ideia; quando a ferramenta abrir, você já sabe o que testar.",
+      "cautela": "Hoje os mundos ficam coerentes só por alguns minutos."
+    }
+  ],
+  "perfis": {
+    "estudante": {
+      "nome": "Estudante ou quem está começando a carreira",
+      "previsoes": [3, 4, 1],
+      "plano_30_dias": "Semana 1: escolha uma tarefa da área que você quer e faça inteira com um agente. Semana 2: repita com outra. Semana 3: escreva o antes e depois das duas. Semana 4: monte um portfólio com as 3 entregas e mostre em toda candidatura."
+    },
+    "escritorio": {
+      "nome": "Profissional de escritório (administrativo, financeiro, jurídico, marketing)",
+      "previsoes": [4, 3, 9],
+      "plano_30_dias": "Semana 1: liste as 10 tarefas que mais tomam seu tempo. Semana 2: passe 2 delas para um agente, com você conferindo. Semana 3: meça o tempo economizado e os erros achados. Semana 4: proponha ao seu chefe uma terceira, com os números."
+    },
+    "empresa": {
+      "nome": "Dono ou gestor de empresa",
+      "previsoes": [4, 8, 2],
+      "plano_30_dias": "Semana 1: escolha um processo repetitivo e meça o custo atual por entrega. Semana 2: ponha um agente nele com as 5 travas do PREPARE-SE.md. Semana 3: compare o custo por tarefa concluída. Semana 4: decida com o número se amplia ou cancela."
+    },
+    "dev": {
+      "nome": "Quem programa ou já usa agentes de código",
+      "previsoes": [1, 4, 8],
+      "plano_30_dias": "Semana 1: meça a maior tarefa que seu agente termina sem você. Semana 2: ponha bilhete de estado e vigia num trabalho longo. Semana 3: meça custo por tarefa concluída e retentativas. Semana 4: deixe um plano B de modelo pronto."
+    },
+    "curioso": {
+      "nome": "Curioso que quer entender sem pânico",
+      "previsoes": [1, 3, 7],
+      "plano_30_dias": "Semana 1: leia o placar inteiro. Semana 2: escolha 3 previsões e siga a fonte de cada uma. Semana 3: marque no seu placar o que já mudou. Semana 4: converse com alguém da família sobre a previsão 3 (empregos)."
+    }
+  }
+}
