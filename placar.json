@@ -46,7 +46,7 @@
       "sinal": "Empresas comuns (não só as de IA) põem agentes com conta própria (e-mail, agenda, pastas) para cuidar de uma função contínua, com resultado medido.",
       "onde_conferir": "Lançamentos de agentes da OpenAI, Google e Anthropic; pesquisas da Gartner sobre IA agêntica.",
       "conferir_ate": "2027-12-31",
-      "estado": "Os três grandes já vendem agentes que seguem trabalhando depois que você fecha o computador. A Gartner prevê (junho de 2025) que mais de 40% dos projetos de IA agêntica serão cancelados até o fim de 2027, por custo, valor incerto ou controle de risco fraco.",
+      "estado": "A Gartner prevê (junho de 2025) que mais de 40% dos projetos de IA agêntica serão cancelados até o fim de 2027, por custo, valor incerto ou controle de risco fraco.",
       "estado_em": "2026-11-28",
       "fazer_agora": "Antes de pôr mais agentes, ponha as 5 travas do PREPARE-SE.md: custo por tarefa concluída, bilhete de estado, vigia, prova de que fez e plano para quando falha. É o que separa o projeto que fica dos 40% cancelados.",
       "cautela": "A Gartner fala em cancelamento de projetos, não em fracasso da tecnologia."
@@ -73,13 +73,13 @@
       "estado": "Samsung e Google abriram em 12/11/2026 a pré-venda de óculos com Gemini a partir de US$ 395, sem tela. A Meta já vende óculos com IA.",
       "estado_em": "2026-11-28",
       "fazer_agora": "Pense no seu trabalho que acontece longe da mesa (visita, obra, balcão, sala de aula): é ali que a IA de óculos entra primeiro. Liste 3 momentos em que você queria uma ajuda sem tirar o celular do bolso.",
-      "cautela": "Óculos com IA podem continuar nicho; vendas cresceram, mas o ritmo caiu em 2026."
+      "cautela": "Óculos com IA podem continuar nicho: vender no varejo não quer dizer uso diário."
     },
     {
       "id": 7,
       "titulo": "Táxi sem motorista em cidades do mundo todo",
       "previsao": "O robotáxi deixa de ser novidade de poucas cidades americanas e passa a operar em grandes cidades de vários países.",
-      "sinal": "Viagens comerciais sem motorista abertas ao público fora dos EUA e da China (Tóquio, Londres ou Europa).",
+      "sinal": "Viagens comerciais sem motorista abertas ao público no Japão ou na Europa (Tóquio, Londres).",
       "onde_conferir": "Blog da Waymo; anúncios da Tesla, Zoox, Baidu Apollo Go e Pony.ai.",
       "conferir_ate": "2027-12-31",
       "estado": "A Waymo faz mais de meio milhão de viagens por semana (setembro de 2026) e anunciou Tóquio para 2027.",
@@ -121,7 +121,7 @@
       "estado": "O Google DeepMind anunciou o Genie 4 em 27/10/2026: mundo interativo em tempo real, com áudio, ainda em prévia de pesquisa.",
       "estado_em": "2026-11-28",
       "fazer_agora": "Se você ensina, treina ou vende: imagine sua aula, seu treinamento ou seu produto como um lugar onde a pessoa entra e pratica. Anote uma ideia; quando a ferramenta abrir, você já sabe o que testar.",
-      "cautela": "Hoje os mundos ficam coerentes só por alguns minutos."
+      "cautela": "O Genie 4 ainda é prévia de pesquisa, sem acesso aberto ao público."
     }
   ],
   "perfis": {
