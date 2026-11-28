@@ -313,10 +313,10 @@
   <figure class="f2"><img src="assets/banner.jpg" alt="Placar 2027: as 10 previsões de IA e o sinal que prova cada uma" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
-      <a class="btn" href="#comecar">Copiar o pedido e começar
+      <a class="btn copiar-topo" href="#comecar">Copiar o pedido e começar
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <a class="btn ghost" href="#jeitos">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Ver as 10 previsões</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>Ver as 10 previsões</a>
     </div>
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e sem programar: você cola um pedido na IA que já usa.</span></li>
@@ -352,7 +352,7 @@
       <p class="usa">Suas 3: <b>previsões 3, 4 e 1</b></p></article>
     <article class="pub"><img class="quem-img" src="assets/quem-escritorio.jpg" alt="Profissional de escritório conferindo uma planilha" loading="lazy" width="760" height="507">
       <h3>Você trabalha em escritório</h3>
-      <p>Administrativo, financeiro, jurídico, marketing. Você passa 2 tarefas para um agente, confere, mede o tempo ganho e leva o número ao seu chefe.</p>
+      <p>Administrativo, financeiro, jurídico, marketing. Você passa 2 tarefas para um agente (uma IA que faz a tarefa sozinha), confere, mede o tempo ganho e leva o número ao seu chefe.</p>
       <p class="usa">Suas 3: <b>previsões 4, 3 e 9</b></p></article>
     <article class="pub"><img class="quem-img" src="assets/quem-empresa.jpg" alt="Dono de pequena empresa no balcão com um tablet" loading="lazy" width="760" height="507">
       <h3>Você tem ou dirige uma empresa</h3>
@@ -838,6 +838,8 @@ Não trate previsão como fato e não invente número: use só os que estão no 
       setTimeout(fim(falhou),1500);
     }else{ falhou(); }
   });
+
+  [].forEach.call(document.querySelectorAll('.copiar-topo'),function(b){ b.addEventListener('click',function(){ var c=direto(); if(!c){ try{ navigator.clipboard.writeText(tx.textContent); }catch(e){} } b.firstChild.textContent='Pedido copiado: cole na sua IA '; }); });
 
   /* o placar: 4 estados por previsão, gravados neste aparelho (aconteceu = 1, parcial = 0,5) */
   var KP='placar-ia-2027-marcas', marcas={};

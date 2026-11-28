@@ -9,7 +9,7 @@
 <title>Placar 2027 — the 10 AI predictions, the signal that proves each one and what you do now</title>
 <meta name="description" content="A free INEMA kit. The 10 AI predictions for 2027, each with the signal that proves it happened, the date to check and what you do now. You mark the scoreboard and an AI shows the 3 that matter most to you.">
 <meta property="og:title" content="Placar 2027 — the 10 AI predictions">
-<meta property="og:description" content="Does 2027 change all? You don't need to fear them. The scoreboard says what to do. Free at inema.club, right on the internet.">
+<meta property="og:description" content="Does 2027 change everything? You don't need to fear them. The scoreboard says what to do. Free at inema.club, right on the internet.">
 <meta property="og:image" content="https://inematds.github.io/placar-ia-2027/guia/assets/banner-en.jpg">
 <link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/placar-ia-2027/guia/">
 <link rel="alternate" hreflang="en" href="https://inematds.github.io/placar-ia-2027/guia/en/">
@@ -306,17 +306,17 @@
   <div class="h-top">
     <h1>
       <span class="marcao"><span class="forte">Placar 2027</span> <span class="esp">AI predictions</span></span><span class="vh">: </span>
-      <span class="manchete"><span class="l">Does 2027 change all?</span> <span class="l">You need not fear them.</span> <span class="l"><em>The board says what to do.</em></span></span>
+      <span class="manchete"><span class="l">Does 2027 change everything?</span> <span class="l">You need not be afraid.</span> <span class="l"><em>It shows what to do.</em></span></span>
     </h1>
     <p class="lead">A new AI prediction comes out every day, and it is hard to know which one to believe. Placar 2027 gathers the ten biggest, each with the signal that proves it happened, the date to check and what you do now. You say what you do and an AI shows the three that matter most to you.</p>
   </div>
   <figure class="f2"><img src="../assets/banner-en.jpg" alt="Placar 2027: the 10 AI predictions and the signal that proves each one" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
-      <a class="btn" href="#comecar">Copy the request and start
+      <a class="btn copiar-topo" href="#comecar">Copy the request and start
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <a class="btn ghost" href="#jeitos">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>See the 10 predictions</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>See the 10 predictions</a>
     </div>
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Free and no coding: you paste a request into the AI you already use.</span></li>
@@ -352,7 +352,7 @@
       <p class="usa">Your 3: <b>predictions 3, 4 and 1</b></p></article>
     <article class="pub"><img class="quem-img" src="../assets/quem-escritorio.jpg" alt="Office worker checking a spreadsheet" loading="lazy" width="760" height="507">
       <h3>You work in an office</h3>
-      <p>Admin, finance, legal, marketing. You hand 2 tasks to an agent, check them, measure the time saved and take the number to your boss.</p>
+      <p>Admin, finance, legal, marketing. You hand 2 tasks to an agent (an AI that does the task on its own), check them, measure the time saved and take the number to your boss.</p>
       <p class="usa">Your 3: <b>predictions 4, 3 and 9</b></p></article>
     <article class="pub"><img class="quem-img" src="../assets/quem-empresa.jpg" alt="Small business owner at the counter with a tablet" loading="lazy" width="760" height="507">
       <h3>You own or run a business</h3>
@@ -838,6 +838,8 @@ Do not treat predictions as facts and do not make up numbers: use only the ones 
       setTimeout(fim(falhou),1500);
     }else{ falhou(); }
   });
+
+  [].forEach.call(document.querySelectorAll('.copiar-topo'),function(b){ b.addEventListener('click',function(){ var c=direto(); if(!c){ try{ navigator.clipboard.writeText(tx.textContent); }catch(e){} } b.firstChild.textContent='Request copied: paste it into your AI '; }); });
 
   
   var KP='placar-ia-2027-marcas', marcas={};

@@ -313,10 +313,10 @@
   <figure class="f2"><img src="../assets/banner-es.jpg" alt="Placar 2027: las 10 predicciones de IA y la señal que prueba cada una" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
-      <a class="btn" href="#comecar">Copiar el pedido y empezar
+      <a class="btn copiar-topo" href="#comecar">Copiar el pedido y empezar
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <a class="btn ghost" href="#jeitos">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>Ver las 10 predicciones</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>Ver las 10 predicciones</a>
     </div>
     <ul class="fatos">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis y sin programar: pegas un pedido en la IA que ya usas.</span></li>
@@ -352,7 +352,7 @@
       <p class="usa">Tus 3: <b>predicciones 3, 4 y 1</b></p></article>
     <article class="pub"><img class="quem-img" src="../assets/quem-escritorio.jpg" alt="Profesional de oficina revisando una hoja de cálculo" loading="lazy" width="760" height="507">
       <h3>Trabajas en una oficina</h3>
-      <p>Administración, finanzas, legal, marketing. Pasas 2 tareas a un agente, las revisas, mides el tiempo ganado y le llevas el número a tu jefe.</p>
+      <p>Administración, finanzas, legal, marketing. Pasas 2 tareas a un agente (una IA que hace la tarea sola), las revisas, mides el tiempo ganado y le llevas el número a tu jefe.</p>
       <p class="usa">Tus 3: <b>predicciones 4, 3 y 9</b></p></article>
     <article class="pub"><img class="quem-img" src="../assets/quem-empresa.jpg" alt="Dueño de pequeña empresa en el mostrador con una tableta" loading="lazy" width="760" height="507">
       <h3>Tienes o diriges una empresa</h3>
@@ -838,6 +838,8 @@ No trates una predicción como hecho y no inventes números: usa solo los que es
       setTimeout(fim(falhou),1500);
     }else{ falhou(); }
   });
+
+  [].forEach.call(document.querySelectorAll('.copiar-topo'),function(b){ b.addEventListener('click',function(){ var c=direto(); if(!c){ try{ navigator.clipboard.writeText(tx.textContent); }catch(e){} } b.firstChild.textContent='Pedido copiado: pégalo en tu IA '; }); });
 
   
   var KP='placar-ia-2027-marcas', marcas={};
