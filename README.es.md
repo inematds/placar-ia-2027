@@ -35,6 +35,29 @@ Si tu IA no abre enlaces, descarga el [ZIP del kit](https://github.com/inematds/
 **¿Solo quieres entender, sin instalar?** El marcador de la [guía](https://inematds.github.io/placar-ia-2027/guia/es/) ya funciona en tu navegador: las marcas quedan en tu dispositivo.
 **¿Dónde descargar?** No hay instalador: [ZIP del kit](https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip) o este repositorio.
 
+## Cuánto cuesta
+
+La guía, el kit y el marcador son gratuitos y no se cobra por usarlos. Para descubrir tus 3 predicciones, pegas un pedido en la IA que ya usas, y eso gasta el límite de tu plan en ella. Si piensas suscribirte a una IA, revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Lee el marcador, te pregunta a qué te dedicas, elige 3 predicciones y arma un plan de 30 días. La conversación gasta el límite de tu plan en la IA.
+- **⚙️ Programa, sin IA:** Marcar el marcador en la página, ver los planes listos por perfil, sumar los puntos y generar el informe. Todo corre en tu dispositivo, sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a cambiar la exageración y el pánico sobre la IA en 2027 por señales que se pueden verificar, una fecha para mirar y una acción para hacer ahora. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Las 10 predicciones](placar.json)**: muestra, en cada predicción, la señal que la prueba, dónde y hasta cuándo verificar, la situación leída el 28/11/2026 y qué hacer ahora.
+- **[El pedido para tu IA (en portugués)](prompts/pedido.md)**: orienta a la IA para que te pregunte a qué te dedicas, señale las 3 predicciones que más te afectan y arme un plan de 30 días.
+- **[Los 5 seguros para usar agentes (en portugués)](PREPARE-SE.md)**: explica 5 cuidados con los agentes (IA que hace tareas sola), desde el costo hasta el plan para fallas, y cómo empezar con cada uno.
+- **[El programa del marcador](placar.py)**: muestra las predicciones, guarda tus marcas y notas en la computadora, suma los puntos y genera un informe. Necesita Python 3.
+
+**Lo que viene incluido**
+
+- **[5 perfiles con plan de 30 días](placar.json)**: indica 3 predicciones y un plan semanal para estudiante, oficina, empresa, quien programa o curioso.
+- **[7 pruebas automáticas](testes/test_placar.py)**: verifica si las 10 predicciones están completas, si los perfiles coinciden y si la cuenta de los puntos está bien. Necesita Python 3.
+
 ---
 
 ## Instalación técnica

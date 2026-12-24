@@ -35,6 +35,29 @@ If your AI does not open links, download the [kit ZIP](https://github.com/inemat
 **Just want to understand, without installing?** The scoreboard in the [guide](https://inematds.github.io/placar-ia-2027/guia/en/) already works in your browser: your marks stay on your device.
 **Where to download?** There is no installer: [kit ZIP](https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip) or this repository.
 
+## How much it costs
+
+The guide, the kit and the scoreboard are free, and there is no charge for use. To find your 3 predictions, you paste a request into the AI you already use, and that uses up your plan's limit on it. If you are thinking about subscribing to an AI, check the price on the official site.
+
+- **🧠 AI:** Reads the scoreboard, asks what you do, picks 3 predictions and builds a 30-day plan. The chat uses up your plan's limit on the AI.
+- **⚙️ Software, no AI:** Marking the scoreboard on the page, seeing the ready-made plans by profile, adding up the points and generating the report. Everything runs on your device, without using any AI.
+
+## What’s in the kit
+
+This kit helps you trade the hype and panic about AI in 2027 for signals you can check, a date to look and one action to take now. Here’s what you get:
+
+**The main pieces**
+
+- **[The 10 predictions](placar.json)**: shows, for each prediction, the signal that proves it, where and by when to check, where things stood on Nov 28, 2026 and what to do now.
+- **[The request for your AI (in Portuguese)](prompts/pedido.md)**: guides the AI to ask what you do, point out the 3 predictions that matter most to you and build a 30-day plan.
+- **[The 5 safeguards for using agents (in Portuguese)](PREPARE-SE.md)**: explains 5 precautions with agents (AI that does tasks on its own), from cost to a plan for failures, and how to get started on each one.
+- **[The scoreboard program](placar.py)**: shows the predictions, keeps your marks and notes on your computer, adds up the points and generates a report. It needs Python 3.
+
+**What comes with it**
+
+- **[5 profiles with a 30-day plan](placar.json)**: suggests 3 predictions and a weekly plan for a student, an office worker, a business, someone who codes or someone who is just curious.
+- **[7 automated tests](testes/test_placar.py)**: checks whether the 10 predictions are complete, whether the profiles match and whether the points add up correctly. It needs Python 3.
+
 ---
 
 ## Technical installation

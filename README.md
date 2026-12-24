@@ -35,6 +35,29 @@ Se a sua IA não abrir links, baixe o [ZIP do kit](https://github.com/inematds/p
 **Quer só entender, sem instalar?** O placar do [guia](https://inematds.github.io/placar-ia-2027/guia/) já funciona no navegador: as marcas ficam no seu aparelho.
 **Onde baixar?** Não há instalador: [ZIP do kit](https://github.com/inematds/placar-ia-2027/archive/refs/heads/main.zip) ou este repositório.
 
+## Quanto custa
+
+O guia, o kit e o placar são gratuitos e não há cobrança por uso. Para descobrir as suas 3 previsões, você cola um pedido na IA que já usa, e isso gasta o limite do seu plano nela. Se pensa em assinar uma IA, confira o preço no site oficial.
+
+- **🧠 IA:** Lê o placar, pergunta o que você faz, escolhe 3 previsões e monta um plano de 30 dias. A conversa gasta o limite do seu plano na IA.
+- **⚙️ Programa, sem IA:** Marcar o placar na página, ver os planos prontos por perfil, somar os pontos e gerar o relatório. Tudo roda no seu aparelho, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você trocar o exagero e o pânico sobre a IA em 2027 por sinais que se conferem, uma data para olhar e uma ação para fazer agora. Para isso, você recebe:
+
+**As peças principais**
+
+- **[As 10 previsões](placar.json)**: mostra, em cada previsão, o sinal que prova, onde e até quando conferir, a situação lida em 28/11/2026 e o que fazer agora.
+- **[O pedido para a sua IA](prompts/pedido.md)**: orienta a IA a perguntar o que você faz, apontar as 3 previsões que mais mexem com você e montar um plano de 30 dias.
+- **[As 5 travas para usar agentes](PREPARE-SE.md)**: explica 5 cuidados com agentes (IA que faz tarefas sozinha), do custo ao plano para falhas, e como começar cada um.
+- **[O programa do placar](placar.py)**: mostra as previsões, guarda suas marcas e notas no computador, soma os pontos e gera um relatório. Precisa do Python 3.
+
+**O que vem junto**
+
+- **[5 perfis com plano de 30 dias](placar.json)**: indica 3 previsões e um plano semanal para estudante, escritório, empresa, quem programa ou curioso.
+- **[7 testes automáticos](testes/test_placar.py)**: confere se as 10 previsões estão completas, se os perfis batem e se a conta dos pontos está certa. Precisa do Python 3.
+
 ---
 
 ## Instalação técnica
